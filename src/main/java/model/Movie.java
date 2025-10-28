@@ -14,6 +14,29 @@ public class Movie extends Item {
     }
 
 
+    public String getDirector() {
+        return director;
+    }
+
+    public void setDirector(String director) {
+        this.director = director;
+    }
+
+    public int getDuration() {
+        return duration;
+    }
+
+    public void setDuration(int duration) {
+        this.duration = duration;
+    }
+
+    public String getGenre() {
+        return genre;
+    }
+
+    public void setGenre(String genre) {
+        this.genre = genre;
+    }
 
     // Relevance score based on user's preferences
     @Override
@@ -28,5 +51,16 @@ public class Movie extends Item {
         return base;
     }
 
+    @Override
+    public String toString() {
+        return "Movie{" +
+                "id=" + getId() +
+                ", title='" + getTitle() + '\'' +
+                ", director='" + director + '\'' +
+                ", genre='" + genre + '\'' +
+                ", duration=" + duration +
+                ", rating=" + getRating() +
+                '}';
+    }
 
 }
