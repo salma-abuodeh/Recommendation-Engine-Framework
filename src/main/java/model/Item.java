@@ -15,6 +15,6 @@ public abstract class Item {
     public String getTitle(){ return title; }
     public double getRating(){ return rating; }
 
-    public abstract double relevance(User user);
+    public abstract double relevance(User user1);
 
 }
