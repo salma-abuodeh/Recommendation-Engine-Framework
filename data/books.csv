@@ -1,0 +1,21 @@
+id,title,rating,author,genre
+B001,The Pragmatic Programmer,4.8,"Andrew Hunt|David Thomas",Programming
+B002,Effective Java,4.9,Joshua Bloch,Programming
+B003,Clean Code,4.7,Robert C. Martin,Programming
+B004,Design Patterns,4.6,Erich Gamma,Architecture
+B005,Refactoring,4.5,Martin Fowler,Software Engineering
+B006,To Kill a Mockingbird,4.4,Harper Lee,Classic
+B007,1984,4.8,George Orwell,Dystopian
+B008,The Great Gatsby,4.2,F. Scott Fitzgerald,Classic
+B009,Deep Work,4.3,Cal Newport,Productivity
+B010,The Lean Startup,4.1,Eric Ries,Business
+B011,The Hobbit,4.8,J.R.R. Tolkien,Fantasy
+B012,Harry Potter and the Sorcerer's Stone,4.7,J.K. Rowling,Fantasy
+B013,Thinking Fast and Slow,4.5,Daniel Kahneman,Behavioral Science
+B014,Sapiens,4.6,Yuval Noah Harari,History
+B015,The Psychology of Money,4.4,Morgan Housel,Finance
+B016,Atomic Habits,4.6,James Clear,Self-Help
+B017,The Alchemist,4.3,Paulo Coelho,Philosophy
+B018,Dune,4.7,Frank Herbert,Sci-Fi
+B019,The Martian,4.5,Andy Weir,Sci-Fi
+B020,Rich Dad Poor Dad,4.0,Robert Kiyosaki,Finance
