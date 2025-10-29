@@ -1,0 +1,21 @@
+id,title,rating,instructor,difficulty,category
+C001,Introduction to Machine Learning,4.8,Andrew Ng,Intermediate,AI
+C002,Data Structures and Algorithms,4.7,Robert Sedgewick,Advanced,Computer Science
+C003,Web Development Bootcamp,4.6,Angela Yu,Beginner,Web Development
+C004,Database Systems,4.5,Jennifer Widom,Intermediate,Computer Science
+C005,Cloud Computing Foundations,4.4,Ian Goodfellow,Intermediate,Cloud
+C006,Operating Systems Concepts,4.3,Abraham Silberschatz,Advanced,Computer Science
+C007,Creative Writing Basics,4.2,John Gardner,Beginner,Arts
+C008,Behavioral Economics,4.1,Dan Ariely,Intermediate,Economics
+C009,Digital Marketing,4.0,Seth Godin,Beginner,Business
+C010,Deep Learning Specialization,4.9,Yann LeCun,Advanced,AI
+C011,Intro to Cybersecurity,4.3,Kevin Mitnick,Beginner,Cybersecurity
+C012,Game Development Basics,4.4,Tim Schafer,Intermediate,Game Development
+C013,Android App Development,4.5,Philipp Lackner,Intermediate,Mobile
+C014,Data Visualization,4.2,Andy Kirk,Beginner,Data Science
+C015,DevOps Fundamentals,4.1,Kelsey Hightower,Intermediate,Cloud
+C016,Blockchain Basics,4.0,Vitalik Buterin,Beginner,Blockchain
+C017,UI/UX Design,4.3,Don Norman,Intermediate,Design
+C018,Ethical Hacking,4.6,Bruce Schneier,Advanced,Cybersecurity
+C019,Neural Networks,4.7,Yoshua Bengio,Advanced,AI
+C020,Software Testing,4.2,James Bach,Intermediate,Software Engineering

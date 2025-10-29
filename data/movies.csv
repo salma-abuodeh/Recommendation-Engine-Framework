@@ -1,0 +1,21 @@
+id,title,rating,director,duration,genre
+M001,Inception,4.8,Christopher Nolan,148,Sci-Fi
+M002,The Matrix,4.7,"Lana Wachowski|Lilly Wachowski",136,Sci-Fi
+M003,The Godfather,4.9,Francis Ford Coppola,175,Crime
+M004,Interstellar,4.6,Christopher Nolan,169,Sci-Fi
+M005,Parasite,4.5,Bong Joon Ho,132,Drama
+M006,The Dark Knight,4.9,Christopher Nolan,152,Action
+M007,Spirited Away,4.8,Hayao Miyazaki,125,Animation
+M008,Forrest Gump,4.4,Robert Zemeckis,142,Drama
+M009,La La Land,4.3,Damien Chazelle,128,Romance
+M010,The Social Network,4.2,David Fincher,120,Biography
+M011,Avengers: Endgame,4.5,Anthony Russo|Joe Russo,181,Action
+M012,Shawshank Redemption,4.9,Frank Darabont,142,Drama
+M013,Fight Club,4.8,David Fincher,139,Thriller
+M014,Whiplash,4.7,Damien Chazelle,106,Drama
+M015,Up,4.3,Pete Docter,96,Animation
+M016,Inside Out,4.4,Pete Docter,95,Animation
+M017,Coco,4.5,Lee Unkrich,109,Animation
+M018,Titanic,4.2,James Cameron,195,Romance
+M019,The Irishman,4.1,Martin Scorsese,209,Crime
+M020,Her,4.0,Spike Jonze,126,Romance
