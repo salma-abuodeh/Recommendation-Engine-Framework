@@ -30,7 +30,6 @@ public class Book extends Item {
         if (user.getMinRating() > getRating()) {
             score -= 1.0;
         }
-
         return score;
     }
 }
