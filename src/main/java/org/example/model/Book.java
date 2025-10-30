@@ -1,4 +1,4 @@
-package model;
+package org.example.model;
 
 public class Book extends Item {
     private final String author;
