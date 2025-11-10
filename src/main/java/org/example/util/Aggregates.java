@@ -13,6 +13,20 @@ public class Aggregates {
                 .orElse(0.0);
     }
 
+    public static double maxRating(List<? extends Item> items) {
+        return items.stream()
+                .mapToDouble(Item::getRating)
+                .max()
+                .orElse(0.0);
+    }
+
+
+    public static double minRating(List<? extends Item> items) {
+        return items.stream()
+                .mapToDouble(Item::getRating)
+                .min()
+                .orElse(0.0);
+    }
 
 
 }
