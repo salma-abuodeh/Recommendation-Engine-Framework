@@ -29,7 +29,7 @@ public class Repository<T extends Item> {
 
 
     public List<T> findAll() {
-        return new ArrayList<>(items); // returns a separate copy
+        return new ArrayList<>(items);
     }
 
 
