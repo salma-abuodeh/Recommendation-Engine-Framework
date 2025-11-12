@@ -1,0 +1,44 @@
+package org.example.util;
+
+
+import org.example.model.Item;
+
+import java.util.*;
+import java.util.function.Predicate;
+import java.util.stream.Collectors;
+
+public class Repository<T extends Item> {
+
+    private final List<T> items = new ArrayList<>();
+
+
+    public void add(T item) {
+        items.add(item);
+    }
+
+
+    public void addAll(Collection<T> newItems) {
+        items.addAll(newItems);
+    }
+
+    public Optional<T> findById(String id) {
+        return items.stream()
+                .filter(i -> i.getId().equals(id))
+                .findFirst();
+    }
+
+
+    public List<T> findAll() {
+        return new ArrayList<>(items);
+    }
+
+
+
+    public List<T> filter(Predicate<T> predicate) {
+        return items.stream()
+                .filter(predicate)
+                .collect(Collectors.toList());
+    }
+
+
+}
