@@ -25,7 +25,7 @@ class RecommenderTest {
                 new Book("B5", "Advanced Java", 4.2, "John Doe", "Programming")
         );
 
-        user = new User(1, "Salma", List.of("Programming", "Software Design"), 4.0);
+        user = new User("1", "Salma", List.of("Programming", "Software Design"), 4.0);
     }
 
     @Test
@@ -74,4 +74,16 @@ class RecommenderTest {
     void testCompareSequentialAndParallel() {
         assertDoesNotThrow(() -> recommender.compareSequentialAndParallel(books, user));
     }
+
+    @Test
+    void testParallelRatingSum() {
+        double expected = books.stream()
+                .mapToDouble(Book::getRating)
+                .sum();
+
+        double actual = recommender.parallelRatingSum(books);
+
+        assertEquals(expected, actual, 0.0001);
+    }
+
 }

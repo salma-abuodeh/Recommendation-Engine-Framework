@@ -2,6 +2,7 @@ package org.example.service;
 
 import org.example.model.*;
 import java.util.*;
+import java.util.concurrent.ForkJoinPool;
 import java.util.function.*;
 import java.util.stream.*;
 
@@ -87,6 +88,15 @@ public class Recommender<T extends Item> {
                 .average()
                 .orElse(0.0);
         long timePar = System.nanoTime() - startPar;
+    }
+
+    public double parallelRatingSum(List<T> items) {
+
+        ForkJoinPool pool = new ForkJoinPool();
+
+        RatingSumTask<T> task = new RatingSumTask<>(items, 0, items.size());
+
+        return pool.invoke(task);
     }
 
 
