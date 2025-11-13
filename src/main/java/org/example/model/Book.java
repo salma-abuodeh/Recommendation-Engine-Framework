@@ -32,4 +32,16 @@ public class Book extends Item {
         }
         return score;
     }
+    @Override
+    public String toString() {
+        return "Book{" +
+                "id='" + getId() + '\'' +
+                ", title='" + getTitle() + '\'' +
+                ", author='" + author + '\'' +
+                ", genre='" + genre + '\'' +
+                ", rating=" + getRating() +
+                '}';
+    }
+
+
 }
