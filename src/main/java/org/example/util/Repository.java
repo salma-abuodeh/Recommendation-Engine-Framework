@@ -63,5 +63,12 @@ public class Repository<T extends Item> {
                 .collect(Collectors.toList());
     }
 
+    public List<T> sortByTitleAsc() {
+        return items.stream()
+                .sorted(Comparator.comparing(Item::getTitle))
+                .collect(Collectors.toList());
+    }
+
+
 
 }
