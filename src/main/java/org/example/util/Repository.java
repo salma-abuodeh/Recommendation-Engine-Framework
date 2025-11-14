@@ -39,6 +39,12 @@ public class Repository<T extends Item> {
                 .filter(predicate)
                 .collect(Collectors.toList());
     }
+    public List<T> filterByTitleContains(String keyword) {
+        return items.stream()
+                .filter(i -> i.getTitle().toLowerCase().contains(keyword.toLowerCase()))
+                .collect(Collectors.toList());
+    }
+
 
 
 }
