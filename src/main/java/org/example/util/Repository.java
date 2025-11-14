@@ -69,6 +69,13 @@ public class Repository<T extends Item> {
                 .collect(Collectors.toList());
     }
 
+    public List<T> topN(int n) {
+        return items.stream()
+                .sorted(Comparator.comparingDouble(Item::getRating).reversed())
+                .limit(n)
+                .collect(Collectors.toList());
+    }
+
 
 
 }
