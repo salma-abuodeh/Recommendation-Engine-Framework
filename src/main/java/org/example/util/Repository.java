@@ -57,5 +57,11 @@ public class Repository<T extends Item> {
                 .collect(Collectors.toList());
     }
 
+    public List<T> sortByRatingDesc() {
+        return items.stream()
+                .sorted(Comparator.comparingDouble(Item::getRating).reversed())
+                .collect(Collectors.toList());
+    }
+
 
 }
