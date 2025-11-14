@@ -75,6 +75,11 @@ public class Repository<T extends Item> {
                 .limit(n)
                 .collect(Collectors.toList());
     }
+    public List<T> filterAll(Predicate<T>... predicates) {
+        return items.stream()
+                .filter(Arrays.stream(predicates).reduce(x -> true, Predicate::and))
+                .collect(Collectors.toList());
+    }
 
 
 
