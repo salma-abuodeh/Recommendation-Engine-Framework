@@ -57,5 +57,30 @@ public class Repository<T extends Item> {
                 .collect(Collectors.toList());
     }
 
+    public List<T> sortByRatingDesc() {
+        return items.stream()
+                .sorted(Comparator.comparingDouble(Item::getRating).reversed())
+                .collect(Collectors.toList());
+    }
+
+    public List<T> sortByTitleAsc() {
+        return items.stream()
+                .sorted(Comparator.comparing(Item::getTitle))
+                .collect(Collectors.toList());
+    }
+
+    public List<T> topN(int n) {
+        return items.stream()
+                .sorted(Comparator.comparingDouble(Item::getRating).reversed())
+                .limit(n)
+                .collect(Collectors.toList());
+    }
+    public List<T> filterAll(Predicate<T>... predicates) {
+        return items.stream()
+                .filter(Arrays.stream(predicates).reduce(x -> true, Predicate::and))
+                .collect(Collectors.toList());
+    }
+
+
 
 }
