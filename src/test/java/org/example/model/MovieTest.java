@@ -57,6 +57,59 @@ class MovieTest {
         assertTrue(out.contains("136"));
         assertTrue(out.contains("4.7"));
     }
+    @Test
+    void testRelevance_UserPreferredGenreBoost() throws Exception {
 
+        Path path = resources.resolve("movies.csv");
+        List<Movie> movies = FileLoader.loadMovies(path);
+
+        Movie m = movies.get(0);
+
+        User user = new User(
+                "U900",
+                "Mohammad",
+                List.of("Sci-Fi", "Action"),
+                3.0
+        );
+
+        double score = m.relevance(user);
+
+
+        assertEquals(4.8 * 1.2, score);
+    }
+
+    @Test
+    void testRelevance_UserMinRatingHigher() throws Exception {
+
+        Path path = resources.resolve("movies.csv");
+        List<Movie> movies = FileLoader.loadMovies(path);
+
+        Movie m = movies.get(9);
+
+        User user = new User(
+                "U901",
+                "Salma",
+                List.of("Romance"),
+                4.5
+        );
+
+        double score = m.relevance(user);
+
+
+        assertEquals(m.getRating() * 0.8, score);
+    }
+
+    @Test
+    void testRelevance_NoUser_FromCSV() throws Exception {
+
+        Path path = resources.resolve("movies.csv");
+        List<Movie> movies = FileLoader.loadMovies(path);
+
+        Movie m = movies.get(5);
+
+        double score = m.relevance(null);
+
+        assertEquals(m.getRating(), score);
+    }
 
 }
