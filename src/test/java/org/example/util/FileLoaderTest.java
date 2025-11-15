@@ -87,9 +87,4 @@ class FileLoaderTest {
         assertTrue(u.getPreferredGenres().contains("AI"));
         assertEquals(4.2, u.getMinRating());
     }
-
-
-
-
-
 }
