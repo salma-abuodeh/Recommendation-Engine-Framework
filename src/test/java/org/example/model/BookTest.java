@@ -55,6 +55,46 @@ class BookTest {
         assertTrue(out.contains("Programming"));
         assertTrue(out.contains("4.9"));
     }
+    @Test
+    void testRelevance_UserPreferredGenreBoost() throws Exception {
 
+        Path path = resources.resolve("books.csv");
+        List<Book> books = FileLoader.loadBooks(path);
+
+        Book b = books.get(0); // genre = Programming
+
+        User user = new User(
+                "U200",
+                "Mohammad",
+                List.of("Programming", "AI"),
+                3.0
+        );
+
+        double score = b.relevance(user);
+
+
+        assertEquals(5.8, score);
+    }
+
+    @Test
+    void testRelevance_UserMinRatingHigher() throws Exception {
+
+        Path path = resources.resolve("books.csv");
+        List<Book> books = FileLoader.loadBooks(path);
+
+        Book b = books.get(7);
+
+        User user = new User(
+                "U201",
+                "Salma",
+                List.of("History"),
+                4.5
+        );
+
+        double score = b.relevance(user);
+
+
+        assertEquals(b.getRating() - 1.0, score);
+    }
 
 }
