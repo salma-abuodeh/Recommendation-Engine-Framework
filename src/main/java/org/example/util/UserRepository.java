@@ -26,6 +26,33 @@ public class UserRepository {
         return new ArrayList<>(users);
     }
 
+    public List<User> filterByNameStartsWith(String prefix) {
+        return users.stream()
+                .filter(u -> u.getName().toLowerCase().startsWith(prefix.toLowerCase()))
+                .collect(Collectors.toList());
+    }
 
+
+
+    public List<User> filterByPreferredGenre(String genre) {
+        return users.stream()
+                .filter(u -> u.getPreferredGenres().contains(genre))
+                .collect(Collectors.toList());
+    }
+
+
+    public List<User> filterByMinRating(double minRating) {
+        return users.stream()
+                .filter(u -> u.getMinRating() >= minRating)
+                .collect(Collectors.toList());
+    }
+
+
+    public User findById(String id) {
+        return users.stream()
+                .filter(u -> u.getId().equalsIgnoreCase(id))
+                .findFirst()
+                .orElse(null);
+    }
 
 }
