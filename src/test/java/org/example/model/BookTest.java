@@ -96,5 +96,17 @@ class BookTest {
 
         assertEquals(b.getRating() - 1.0, score);
     }
+    @Test
+    void testRelevance_NoUser_FromCSV() throws Exception {
+
+        Path path = resources.resolve("books.csv");
+        List<Book> books = FileLoader.loadBooks(path);
+
+        Book b = books.get(10);
+
+        double score = b.relevance(null);
+
+        assertEquals(b.getRating(), score);
+    }
 
 }
