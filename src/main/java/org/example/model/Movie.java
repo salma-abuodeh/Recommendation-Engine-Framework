@@ -41,7 +41,9 @@ public class Movie extends Item {
     // Relevance score based on user's preferences
     @Override
     public double relevance(User user) {
-        double base = getRating();
+         double base = getRating();
+        if(user == null)
+            return base;
         if (user.getPreferredGenres().contains(genre)) {
             base *= 1.2; // boost if user's preferred genre
         }
