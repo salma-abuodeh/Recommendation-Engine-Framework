@@ -7,10 +7,9 @@ import java.util.*;
 import java.util.function.Predicate;
 import java.util.stream.Collectors;
 
-public class Repository<T extends Item> {
+public class Repository<T extends Item > {
 
     private final List<T> items = new ArrayList<>();
-
 
     public void add(T item) {
         items.add(item);
@@ -80,7 +79,4 @@ public class Repository<T extends Item> {
                 .filter(Arrays.stream(predicates).reduce(x -> true, Predicate::and))
                 .collect(Collectors.toList());
     }
-
-
-
 }
