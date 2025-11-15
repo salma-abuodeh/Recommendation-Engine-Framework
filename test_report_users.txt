@@ -1,0 +1,3 @@
+Recommendations for user user-user
+id=U001, name='Mohammad', genres=[Programming, AI], minRating=4.0
+id=U002, name='Salma', genres=[Classic, Drama], minRating=3.5

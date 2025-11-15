@@ -1,0 +1,3 @@
+Recommendations for user user-book
+Book{id='B001', title='Clean Code', author='Robert C. Martin', genre='Programming', rating=4.7}
+Book{id='B002', title='Refactoring', author='Martin Fowler', genre='Software Engineering', rating=4.5}
