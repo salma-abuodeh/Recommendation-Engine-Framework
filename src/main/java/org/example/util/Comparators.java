@@ -53,6 +53,45 @@ public class Comparators {
     }
 
 
+    //  MOVIE — Movie-specific Comparators
+
+
+    public static Comparator<Movie> byDirectorAsc() {
+        return Comparator.comparing(Movie::getDirector);
+    }
+
+    public static Comparator<Movie> byDirectorDesc() {
+        return Comparator.comparing(Movie::getDirector).reversed();
+    }
+
+    public static Comparator<Movie> byDurationAsc() {
+        return Comparator.comparingInt(Movie::getDuration);
+    }
+
+    public static Comparator<Movie> byDurationDesc() {
+        return Comparator.comparingInt(Movie::getDuration).reversed();
+    }
+
+
+
+    //  COURSE — Course-specific Comparators
+
+
+    public static Comparator<Course> byInstructorAsc() {
+        return Comparator.comparing(Course::getInstructor);
+    }
+
+    public static Comparator<Course> byInstructorDesc() {
+        return Comparator.comparing(Course::getInstructor).reversed();
+    }
+
+    public static Comparator<Course> byDifficultyAsc() {
+        return Comparator.comparing(Course::getDifficulty);
+    }
+
+    public static Comparator<Course> byDifficultyDesc() {
+        return Comparator.comparing(Course::getDifficulty).reversed();
+    }
 
 }
 
