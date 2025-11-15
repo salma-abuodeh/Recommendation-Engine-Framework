@@ -58,6 +58,37 @@ class CourseTest {
         assertTrue(out.contains("AI"));
         assertTrue(out.contains("4.8"));
     }
+    @Test
+    void testCourseRelevance_FromCSV() throws Exception {
+
+        Path path = resources.resolve("courses.csv");
+        List<Course> courses = FileLoader.loadCourses(path);
+
+        Course c = courses.get(0);
+
+        User user = new User(
+                "U150",
+                "Mohammad",
+                List.of("AI", "Programming"),
+                3.0
+        );
+
+        double score = c.relevance(user);
+
+        assertEquals(5.8, score);
+    }
+
+    @Test
+    void testRelevance_NoUser_FromCSV() throws Exception {
+        Path path = resources.resolve("courses.csv");
+        List<Course> courses = FileLoader.loadCourses(path);
+
+        Course c = courses.get(5); // أي كورس
+
+        double score = c.relevance(null);
+
+        assertEquals(c.getRating(), score);
+    }
 
 
 }
