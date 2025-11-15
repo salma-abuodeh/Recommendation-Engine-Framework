@@ -1,0 +1,3 @@
+Recommendations for user user123
+Book{id='B015', title='The Pragmatic Programmer', author='Andrew Hunt|David Thomas', genre='Programming', rating=4.8}
+Book{id='B002', title='Design Patterns', author='Erich Gamma', genre='Architecture', rating=4.6}
