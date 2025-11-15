@@ -69,15 +69,19 @@ public final class FileLoader {
         try (Stream<String> lines = Files.lines(path)) {
 
             return lines.skip(1)
-                    .map(l -> l.split(","))
+                    .map(l -> l.split(","))  // CSV fields
                     .filter(a -> a.length >= 4)
                     .map(a -> new User(
-                            a[0].trim(),       // id (reminder for us)
-                            a[1].trim(),                          // name
-                            Arrays.asList(a[2].trim().split("\\|")), // preferredGenres (list)
-                            Double.parseDouble(a[3].trim())       // minRating
-                    ))
-                    .collect(Collectors.toList());
-        }
+                            a[0].trim(),
+                            a[1].trim(),
+                            Arrays.stream(a[2].trim()
+                                    .replace("\"", "")
+                                        .split("\\|"))
+                                .map(String::trim)
+                                .toList(),
+                        Double.parseDouble(a[3].trim())
+                ))
+                .collect(Collectors.toList());
     }
+}
 }
