@@ -55,7 +55,28 @@ class UserTest {
         assertTrue(out.contains("4.0"));
     }
 
+    @Test
+    void testPreferredGenresParsing() throws Exception {
 
+        Path path = resources.resolve("users.csv");
+        List<User> users = FileLoader.loadUsers(path);
 
+        User u = users.get(2);
 
+        assertTrue(u.getPreferredGenres().contains("Classic"));
+        assertTrue(u.getPreferredGenres().contains("Behavioral Science"));
+        assertTrue(u.getPreferredGenres().contains("Business"));
+        assertEquals(3, u.getPreferredGenres().size());
+    }
+
+    @Test
+    void testMinRating_FromCSV() throws Exception {
+
+        Path path = resources.resolve("users.csv");
+        List<User> users = FileLoader.loadUsers(path);
+
+        User u = users.get(5);
+
+        assertEquals(4.1, u.getMinRating());
+    }
 }
