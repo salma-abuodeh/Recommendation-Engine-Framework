@@ -2,12 +2,13 @@ package org.example.util;
 
 import org.example.model.*;
 import org.junit.jupiter.api.BeforeAll;
-
+import org.junit.jupiter.api.Test;
 
 import java.nio.file.Path;
-
+import java.util.Comparator;
 import java.util.List;
 
+import static org.junit.jupiter.api.Assertions.*;
 
 
 class ComparatorsTest {
@@ -33,5 +34,70 @@ class ComparatorsTest {
     }
 
 
+    // ITEM COMPARATORS
+
+    @Test
+    void testByTitleAsc() {
+        List<Item> sorted = items.stream()
+                .sorted(Comparators.byTitleAsc())
+                .toList();
+
+        assertTrue(isSorted(sorted, Comparator.comparing(Item::getTitle)));
+    }
+
+    @Test
+    void testByTitleDesc() {
+        List<Item> sorted = items.stream()
+                .sorted(Comparators.byTitleDesc())
+                .toList();
+
+        assertTrue(isSorted(sorted,
+                Comparator.comparing(Item::getTitle).reversed()));
+    }
+
+    @Test
+    void testByRatingAsc() {
+        List<Item> sorted = items.stream()
+                .sorted(Comparators.byRatingAsc())
+                .toList();
+
+        assertTrue(isSorted(sorted,
+                Comparator.comparingDouble(Item::getRating)));
+    }
+
+    @Test
+    void testByRatingDesc() {
+        List<Item> sorted = items.stream()
+                .sorted(Comparators.byRatingDesc())
+                .toList();
+
+        assertTrue(isSorted(sorted,
+                Comparator.comparingDouble(Item::getRating).reversed()));
+    }
+
+    @Test
+    void testByIdAsc() {
+        List<Item> sorted = items.stream()
+                .sorted(Comparators.byIdAsc())
+                .toList();
+
+        assertTrue(isSorted(sorted,
+                Comparator.comparing(Item::getId)));
+    }
+
+    @Test
+    void testByIdDesc() {
+        List<Item> sorted = items.stream()
+                .sorted(Comparators.byIdDesc())
+                .toList();
+
+        assertTrue(isSorted(sorted,
+                Comparator.comparing(Item::getId).reversed()));
+    }
+
+    private <T> boolean isSorted(List<T> list, Comparator<T> comparator) {
+        return java.util.stream.IntStream.range(0, list.size() - 1)
+                .allMatch(i -> comparator.compare(list.get(i), list.get(i + 1)) <= 0);
+    }
 
 }
