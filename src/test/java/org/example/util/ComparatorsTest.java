@@ -181,7 +181,7 @@ class ComparatorsTest {
     }
 
 
-    // ------------------------------------------------------
+    // COURSE COMPARATORS
 
     @Test
     void testByInstructorAsc() {
