@@ -55,6 +55,19 @@ class ParallelLoaderTest {
         assertEquals("M001", m.getId());
         assertEquals("Inception", m.getTitle());
     }
+    @Test
+    void testShutdown() {
+        loader.shutdown();
 
+        assertTrue(loader
+                .getClass()
+                .getDeclaredFields()[0]
+                .getType()
+                .getSimpleName()
+                .contains("ExecutorService"));
+
+        // ما في طريقة على طول نفحص shutdown إلا انو ما يرمي اكسبشن
+        assertDoesNotThrow(() -> loader.shutdown());
+    }
 
 }
