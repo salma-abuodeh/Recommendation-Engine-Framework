@@ -64,5 +64,15 @@ class UserRepositoryTest {
         assertEquals("Mohammad", result.get(0).getName());
     }
 
+    // ----------------------------------------------------------
+    @Test
+    void testFilterByPreferredGenre() {
+        List<User> result = repo.filterByPreferredGenre("Programming");
+
+        assertEquals(2, result.size());
+        assertTrue(result.contains(u1));
+        assertTrue(result.contains(u3));
+    }
+
 
 }
