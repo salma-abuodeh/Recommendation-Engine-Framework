@@ -121,7 +121,7 @@ class RepositoryTest {
                                         .compareTo(sorted.get(i + 1).getTitle()) <= 0
                         );
 
-        assertTrue(isSorted, "List is not sorted in ascending title order");
+        assertTrue(isSorted);
     }
 
 
