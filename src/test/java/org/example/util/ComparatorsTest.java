@@ -5,8 +5,8 @@ import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Test;
 
 import java.nio.file.Path;
-import java.util.Comparator;
-import java.util.List;
+import java.util.*;
+import java.util.stream.IntStream;
 
 import static org.junit.jupiter.api.Assertions.*;
 
@@ -27,7 +27,7 @@ class ComparatorsTest {
         courses = FileLoader.loadCourses(resources.resolve("courses.csv"));
 
 
-        items = new java.util.ArrayList<>();
+        items = new ArrayList<>();
         items.addAll(books);
         items.addAll(movies);
         items.addAll(courses);
@@ -226,7 +226,7 @@ class ComparatorsTest {
 
 
     private <T> boolean isSorted(List<T> list, Comparator<T> comparator) {
-        return java.util.stream.IntStream.range(0, list.size() - 1)
+        return IntStream.range(0, list.size() - 1)
                 .allMatch(i -> comparator.compare(list.get(i), list.get(i + 1)) <= 0);
     }
 
