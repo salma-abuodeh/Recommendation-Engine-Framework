@@ -1,0 +1,38 @@
+package org.example.util;
+
+import org.example.model.User;
+import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Test;
+
+import java.util.List;
+
+import static org.junit.jupiter.api.Assertions.*;
+
+class UserRepositoryTest {
+
+    UserRepository repo;
+    User u1, u2, u3;
+
+    @BeforeEach
+    void setup() {
+        repo = new UserRepository();
+
+        u1 = new User("U001", "Mohammad", List.of("AI", "Programming"), 4.0);
+        u2 = new User("U002", "Mona", List.of("Drama", "Romance"), 3.5);
+        u3 = new User("U003", "Salma", List.of("Programming", "Web"), 4.5);
+
+        repo.addAll(List.of(u1, u2, u3));
+    }
+
+    // ----------------------------------------------------------
+    @Test
+    void testAdd() {
+        UserRepository repository = new UserRepository();
+        repository.add(u1);
+
+        List<User> users = repository.findAll();
+        assertEquals(1, users.size());
+        assertEquals("Mohammad", users.get(0).getName());
+    }
+
+}
