@@ -43,4 +43,16 @@ class UserRepositoryTest {
         assertEquals(2, repository.findAll().size());
     }
 
+    // ----------------------------------------------------------
+    @Test
+    void testFindAll() {
+        List<User> all = repo.findAll();
+
+        assertEquals(3, all.size());
+        assertTrue(all.contains(u1));
+        assertTrue(all.contains(u2));
+        assertTrue(all.contains(u3));
+    }
+
+
 }
