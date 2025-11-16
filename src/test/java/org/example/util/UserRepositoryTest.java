@@ -18,8 +18,9 @@ class UserRepositoryTest {
         repo = new UserRepository();
 
         u1 = new User("U001", "Mohammad", List.of("AI", "Programming"), 4.0);
-        u2 = new User("U002", "Mona", List.of("Drama", "Romance"), 3.5);
+        u2 = new User("U002", "Hussein", List.of("Drama", "Romance"), 3.5);
         u3 = new User("U003", "Salma", List.of("Programming", "Web"), 4.5);
+
 
         repo.addAll(List.of(u1, u2, u3));
     }
@@ -52,6 +53,15 @@ class UserRepositoryTest {
         assertTrue(all.contains(u1));
         assertTrue(all.contains(u2));
         assertTrue(all.contains(u3));
+    }
+
+    // ----------------------------------------------------------
+    @Test
+    void testFilterByNameStartsWith() {
+        List<User> result = repo.filterByNameStartsWith("Mo");
+
+        assertEquals(1, result.size());
+        assertEquals("Mohammad", result.get(0).getName());
     }
 
 
