@@ -75,5 +75,38 @@ class RepositoryTest {
 
 
 
+    @Test
+    void testFilterByMinRating() {
+        List<Item> list = repo.filterByMinRating(4.5);
+
+        assertTrue(list.size() > 0);
+        assertTrue(list.stream().allMatch(i -> i.getRating() >= 4.5));
+    }
+
+
+    @Test
+    void testFilterByRatingRange() {
+        List<Item> list = repo.filterByRatingRange(4.0, 4.3);
+
+        assertTrue(list.size() > 0);
+        assertTrue(list.stream().allMatch(i ->
+                i.getRating() >= 4.0 && i.getRating() <= 4.3));
+    }
+
+
+    @Test
+    void testSortByRatingDesc() {
+        List<Item> sorted = repo.sortByRatingDesc();
+
+        assertTrue(sorted.size() > 1);
+
+        for (int i = 0; i < sorted.size() - 1; i++) {
+            assertTrue(sorted.get(i).getRating() >= sorted.get(i + 1).getRating());
+        }
+    }
+
+
+
+
 
 }
