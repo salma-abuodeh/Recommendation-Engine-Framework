@@ -82,7 +82,21 @@ class UserRepositoryTest {
         assertTrue(result.contains(u1));
         assertTrue(result.contains(u3));
     }
+    // ----------------------------------------------------------
+    @Test
+    void testFindById() {
+        User result = repo.findById("U002");
 
+        assertNotNull(result);
+        assertEquals("Hussein", result.getName());
+    }
+
+    @Test
+    void testFindById_NotFound() {
+        User result = repo.findById("U999");
+
+        assertNull(result);
+    }
 
 
 }
