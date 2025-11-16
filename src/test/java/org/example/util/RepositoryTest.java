@@ -128,10 +128,26 @@ class RepositoryTest {
 
     @Test
     void testTopN() {
-        var top = repo.topN(3);
+        List<Item> top = repo.topN(3);
 
         assertEquals(3, top.size());
-        assertTrue(top.get(0).getRating() >= top.get(1).getRating());
+
+        boolean sortedDesc =
+                java.util.stream.IntStream.range(0, top.size() - 1)
+                        .allMatch(i ->
+                                top.get(i).getRating() >= top.get(i + 1).getRating()
+                        );
+
+        assertTrue(sortedDesc);
+
+        double minTopRating = top.get(top.size() - 1).getRating();
+
+        boolean allHigherThanOthers =
+                repo.findAll().stream()
+                        .filter(i -> !top.contains(i))
+                        .allMatch(i -> i.getRating() <= minTopRating);
+
+        assertTrue(allHigherThanOthers);
     }
 
 
