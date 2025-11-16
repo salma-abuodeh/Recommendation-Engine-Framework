@@ -55,6 +55,25 @@ class RepositoryTest {
 
         assertEquals(20, r.findAll().size());
     }
+    @Test
+    void testFilter() {
+        List<Item> list = repo.filter(i -> i.getRating() >= 4.7);
+
+        assertTrue(list.size() > 0);
+        assertTrue(list.stream().allMatch(i -> i.getRating() >= 4.7));
+    }
+
+
+    @Test
+    void testFilterByTitleContains() {
+        List<Item> list  = repo.filterByTitleContains("AI");
+
+        assertTrue(list.size() > 0);
+        assertTrue(list.stream()
+                .allMatch(i -> i.getTitle().toLowerCase().contains("ai")));
+    }
+
+
 
 
 }
