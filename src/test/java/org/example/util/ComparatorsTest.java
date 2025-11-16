@@ -102,7 +102,7 @@ class ComparatorsTest {
 
     @Test
     void testByAuthorAsc() {
-        var sorted = books.stream()
+        List<Book> sorted = books.stream()
                 .sorted(Comparators.byAuthorAsc())
                 .toList();
 
@@ -111,7 +111,7 @@ class ComparatorsTest {
 
     @Test
     void testByAuthorDesc() {
-        var sorted = books.stream()
+        List<Book> sorted = books.stream()
                 .sorted(Comparators.byAuthorDesc())
                 .toList();
 
@@ -121,7 +121,7 @@ class ComparatorsTest {
 
     @Test
     void testByGenreAsc() {
-        var sorted = books.stream()
+        List<Book> sorted = books.stream()
                 .sorted(Comparators.byGenreAsc())
                 .toList();
 
@@ -130,12 +130,51 @@ class ComparatorsTest {
 
     @Test
     void testByGenreDesc() {
-        var sorted = books.stream()
+        List<Book> sorted = books.stream()
                 .sorted(Comparators.byGenreDesc())
                 .toList();
 
         assertTrue(isSorted(sorted,
                 Comparator.comparing(Book::getGenre).reversed()));
+    }
+
+    @Test
+    void testByDirectorAsc() {
+        List<Movie> sorted = movies.stream()
+                .sorted(Comparators.byDirectorAsc())
+                .toList();
+
+        assertTrue(isSorted(sorted, Comparator.comparing(Movie::getDirector)));
+    }
+
+    @Test
+    void testByDirectorDesc() {
+        List<Movie> sorted = movies.stream()
+                .sorted(Comparators.byDirectorDesc())
+                .toList();
+
+        assertTrue(isSorted(sorted,
+                Comparator.comparing(Movie::getDirector).reversed()));
+    }
+
+    @Test
+    void testByDurationAsc() {
+        List<Movie> sorted = movies.stream()
+                .sorted(Comparators.byDurationAsc())
+                .toList();
+
+        assertTrue(isSorted(sorted,
+                Comparator.comparingInt(Movie::getDuration)));
+    }
+
+    @Test
+    void testByDurationDesc() {
+        List<Movie> sorted = movies.stream()
+                .sorted(Comparators.byDurationDesc())
+                .toList();
+
+        assertTrue(isSorted(sorted,
+                Comparator.comparingInt(Movie::getDuration).reversed()));
     }
 
 
