@@ -16,7 +16,7 @@ public class Repository<T extends Item > {
     }
 
 
-    public void addAll(Collection<T> newItems) {
+    public void addAll(Collection<? extends T> newItems) {
         items.addAll(newItems);
     }
 
