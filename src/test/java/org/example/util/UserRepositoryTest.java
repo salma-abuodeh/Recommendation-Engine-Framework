@@ -73,6 +73,16 @@ class UserRepositoryTest {
         assertTrue(result.contains(u1));
         assertTrue(result.contains(u3));
     }
+    // ----------------------------------------------------------
+    @Test
+    void testFilterByMinRating() {
+        List<User> result = repo.filterByMinRating(4.0);
+
+        assertEquals(2, result.size());
+        assertTrue(result.contains(u1));
+        assertTrue(result.contains(u3));
+    }
+
 
 
 }
