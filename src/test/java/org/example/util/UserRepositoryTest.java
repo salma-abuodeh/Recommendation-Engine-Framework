@@ -34,5 +34,13 @@ class UserRepositoryTest {
         assertEquals(1, users.size());
         assertEquals("Mohammad", users.get(0).getName());
     }
+    // ----------------------------------------------------------
+    @Test
+    void testAddAll() {
+        UserRepository repository = new UserRepository();
+        repository.addAll(List.of(u1, u2));
+
+        assertEquals(2, repository.findAll().size());
+    }
 
 }
