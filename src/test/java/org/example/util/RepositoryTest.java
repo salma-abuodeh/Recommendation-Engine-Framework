@@ -153,7 +153,7 @@ class RepositoryTest {
 
     @Test
     void testFilterAll() {
-        var list = repo.filterAll(
+        List<Item> list = repo.filterAll(
                 i -> i.getRating() >= 4.3,
                 i -> i.getTitle().toLowerCase().contains("data")
         );
