@@ -100,11 +100,54 @@ class RepositoryTest {
 
         assertTrue(sorted.size() > 1);
 
-        for (int i = 0; i < sorted.size() - 1; i++) {
-            assertTrue(sorted.get(i).getRating() >= sorted.get(i + 1).getRating());
-        }
+        boolean isSorted =
+                java.util.stream.IntStream.range(0, sorted.size() - 1)
+                        .allMatch(i ->
+                                sorted.get(i).getRating() >= sorted.get(i + 1).getRating()
+                        );
+
+        assertTrue(isSorted);
+    }
+    @Test
+    void testSortByTitleAsc() {
+        List<Item> sorted = repo.sortByTitleAsc();
+
+        assertTrue(sorted.size() > 1);
+
+        boolean isSorted =
+                java.util.stream.IntStream.range(0, sorted.size() - 1)
+                        .allMatch(i ->
+                                sorted.get(i).getTitle()
+                                        .compareTo(sorted.get(i + 1).getTitle()) <= 0
+                        );
+
+        assertTrue(isSorted, "List is not sorted in ascending title order");
     }
 
+
+
+    @Test
+    void testTopN() {
+        var top = repo.topN(3);
+
+        assertEquals(3, top.size());
+        assertTrue(top.get(0).getRating() >= top.get(1).getRating());
+    }
+
+
+    @Test
+    void testFilterAll() {
+        var list = repo.filterAll(
+                i -> i.getRating() >= 4.3,
+                i -> i.getTitle().toLowerCase().contains("data")
+        );
+
+        assertTrue(list.size() > 0);
+
+        assertTrue(list.stream().allMatch(i ->
+                i.getRating() >= 4.3 &&
+                        i.getTitle().toLowerCase().contains("data")));
+    }
 
 
 
