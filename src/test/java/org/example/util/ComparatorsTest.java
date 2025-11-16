@@ -138,6 +138,9 @@ class ComparatorsTest {
                 Comparator.comparing(Book::getGenre).reversed()));
     }
 
+
+    // MOVIE COMPARATORS
+
     @Test
     void testByDirectorAsc() {
         List<Movie> sorted = movies.stream()
@@ -175,6 +178,49 @@ class ComparatorsTest {
 
         assertTrue(isSorted(sorted,
                 Comparator.comparingInt(Movie::getDuration).reversed()));
+    }
+
+
+    // ------------------------------------------------------
+
+    @Test
+    void testByInstructorAsc() {
+        List<Course> sorted = courses.stream()
+                .sorted(Comparators.byInstructorAsc())
+                .toList();
+
+        assertTrue(isSorted(sorted,
+                Comparator.comparing(Course::getInstructor)));
+    }
+
+    @Test
+    void testByInstructorDesc() {
+        List<Course> sorted = courses.stream()
+                .sorted(Comparators.byInstructorDesc())
+                .toList();
+
+        assertTrue(isSorted(sorted,
+                Comparator.comparing(Course::getInstructor).reversed()));
+    }
+
+    @Test
+    void testByDifficultyAsc() {
+        List<Course> sorted = courses.stream()
+                .sorted(Comparators.byDifficultyAsc())
+                .toList();
+
+        assertTrue(isSorted(sorted,
+                Comparator.comparing(Course::getDifficulty)));
+    }
+
+    @Test
+    void testByDifficultyDesc() {
+        List<Course> sorted = courses.stream()
+                .sorted(Comparators.byDifficultyDesc())
+                .toList();
+
+        assertTrue(isSorted(sorted,
+                Comparator.comparing(Course::getDifficulty).reversed()));
     }
 
 
