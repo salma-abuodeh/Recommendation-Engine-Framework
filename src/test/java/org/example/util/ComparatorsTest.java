@@ -95,6 +95,51 @@ class ComparatorsTest {
                 Comparator.comparing(Item::getId).reversed()));
     }
 
+
+
+    // BOOK COMPARATORS
+
+
+    @Test
+    void testByAuthorAsc() {
+        var sorted = books.stream()
+                .sorted(Comparators.byAuthorAsc())
+                .toList();
+
+        assertTrue(isSorted(sorted, Comparator.comparing(Book::getAuthor)));
+    }
+
+    @Test
+    void testByAuthorDesc() {
+        var sorted = books.stream()
+                .sorted(Comparators.byAuthorDesc())
+                .toList();
+
+        assertTrue(isSorted(sorted,
+                Comparator.comparing(Book::getAuthor).reversed()));
+    }
+
+    @Test
+    void testByGenreAsc() {
+        var sorted = books.stream()
+                .sorted(Comparators.byGenreAsc())
+                .toList();
+
+        assertTrue(isSorted(sorted, Comparator.comparing(Book::getGenre)));
+    }
+
+    @Test
+    void testByGenreDesc() {
+        var sorted = books.stream()
+                .sorted(Comparators.byGenreDesc())
+                .toList();
+
+        assertTrue(isSorted(sorted,
+                Comparator.comparing(Book::getGenre).reversed()));
+    }
+
+
+
     private <T> boolean isSorted(List<T> list, Comparator<T> comparator) {
         return java.util.stream.IntStream.range(0, list.size() - 1)
                 .allMatch(i -> comparator.compare(list.get(i), list.get(i + 1)) <= 0);
