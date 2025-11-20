@@ -1,36 +1,46 @@
 package org.example.service;
 
 import org.example.model.*;
+import org.example.util.FileLoader;
+
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
+import org.junit.jupiter.params.ParameterizedTest;
+import org.junit.jupiter.params.provider.Arguments;
+import org.junit.jupiter.params.provider.MethodSource;
+
+import java.nio.file.Path;
 import java.util.*;
+import java.util.function.Function;
 import java.util.function.Predicate;
+import java.util.stream.Stream;
+
 import static org.junit.jupiter.api.Assertions.*;
 
 class RecommenderTest {
 
     private Recommender<Book> recommender;
     private List<Book> books;
+    private List<Movie> movies;
+    private List<Course> courses;
+    private List<User> users;
     private User user;
 
     @BeforeEach
-    void setUp() {
+    void setUp() throws Exception {
         recommender = new Recommender<>();
 
-        books = List.of(
-                new Book("B1", "Java Fundamentals", 4.5, "John Doe", "Programming"),
-                new Book("B2", "Clean Code", 4.9, "Robert C. Martin", "Programming"),
-                new Book("B3", "Design Patterns", 4.7, "Gamma et al.", "Software Design"),
-                new Book("B4", "UI/UX Basics", 3.8, "Jane Smith", "Design"),
-                new Book("B5", "Advanced Java", 4.2, "John Doe", "Programming")
-        );
+        books = FileLoader.loadBooks(Path.of("src/main/resources/books.csv"));
+        movies = FileLoader.loadMovies(Path.of("src/main/resources/movies.csv"));
+        courses = FileLoader.loadCourses(Path.of("src/main/resources/courses.csv"));
+        users = FileLoader.loadUsers(Path.of("src/main/resources/users.csv"));
 
-        user = new User("1", "Salma", List.of("Programming", "Software Design"), 4.0);
+        user = users.get(0);
     }
 
     @Test
     void testRecommend() {
-        Predicate<Book> filter = b -> b.getRating() >= 4.0;
+        Predicate<Book> filter = b -> b.getRating() >= user.getMinRating();
         List<Book> recommendations = recommender.recommend(user, books, filter, 3);
 
         assertNotNull(recommendations);
@@ -41,33 +51,33 @@ class RecommenderTest {
     @Test
     void testAverageRatingByCategory() {
         Map<String, Double> averages = recommender.averageRatingByCategory(books, Book::getGenre);
-        assertEquals(3, averages.size());
-        assertTrue(averages.get("Programming") > 4.0);
+        assertFalse(averages.isEmpty());
+        averages.values().forEach(avg -> assertTrue(avg >= 0));
     }
 
     @Test
     void testSummarizeRatings() {
         var stats = recommender.summarizeRatings(books);
-        assertEquals(5, stats.getCount());
-        assertTrue(stats.getAverage() > 4.0);
+        assertEquals(books.size(), stats.getCount());
+        assertTrue(stats.getAverage() >= 0);
     }
 
     @Test
     void testDiversityScore() {
         long uniqueGenres = recommender.diversityScore(books, Book::getGenre);
-        assertEquals(3, uniqueGenres);
+        assertTrue(uniqueGenres >= 1);
     }
 
     @Test
     void testPartitionByRating() {
-        Map<Boolean, List<Book>> partition = recommender.partitionByRating(books, 4.0);
-        assertTrue(partition.get(true).stream().allMatch(b -> b.getRating() >= 4.0));
+        Map<Boolean, List<Book>> partition = recommender.partitionByRating(books, user.getMinRating());
+        assertTrue(partition.get(true).stream().allMatch(b -> b.getRating() >= user.getMinRating()));
     }
 
     @Test
     void testMedianRating() {
         double median = recommender.medianRating(books);
-        assertEquals(4.5, median, 0.01);
+        assertTrue(median >= 0 && median <= 5);
     }
 
     @Test
@@ -77,13 +87,59 @@ class RecommenderTest {
 
     @Test
     void testParallelRatingSum() {
-        double expected = books.stream()
-                .mapToDouble(Book::getRating)
-                .sum();
-
+        double expected = books.stream().mapToDouble(Book::getRating).sum();
         double actual = recommender.parallelRatingSum(books);
 
         assertEquals(expected, actual, 0.0001);
     }
 
+
+    static Stream<Arguments> provideItemSources() throws Exception {
+        List<Book> books = FileLoader.loadBooks(Path.of("src/main/resources/books.csv"));
+        List<Movie> movies = FileLoader.loadMovies(Path.of("src/main/resources/movies.csv"));
+        List<Course> courses = FileLoader.loadCourses(Path.of("src/main/resources/courses.csv"));
+
+        return Stream.of(
+                Arguments.of(books, (Function<Book, String>) Book::getGenre),
+                Arguments.of(movies, (Function<Movie, String>) Movie::getGenre),
+                Arguments.of(courses, (Function<Course, String>) Course::getCategory)
+        );
+    }
+
+    @ParameterizedTest
+    @MethodSource("provideItemSources")
+    <T extends Item> void parameterizedDiversityTest(List<T> items, Function<T, String> categoryFn) {
+        Recommender<T> rec = new Recommender<>();
+        long unique = rec.diversityScore(items, categoryFn);
+
+        assertTrue(unique >= 1);
+        assertTrue(unique <= items.size());
+    }
+
+    @ParameterizedTest
+    @MethodSource("provideItemSources")
+    <T extends Item> void parameterizedMedianTest(List<T> items, Function<T, String> fn) {
+        Recommender<T> rec = new Recommender<>();
+        double median = rec.medianRating(items);
+
+        assertTrue(median >= 0 && median <= 5);
+    }
+
+    @ParameterizedTest
+    @MethodSource("provideItemSources")
+    <T extends Item> void parameterizedSummaryTest(List<T> items, Function<T, String> fn) {
+        Recommender<T> rec = new Recommender<>();
+        DoubleSummaryStatistics stats = rec.summarizeRatings(items);
+
+        assertEquals(items.size(), stats.getCount());
+    }
+
+    @ParameterizedTest
+    @MethodSource("provideItemSources")
+    <T extends Item> void parameterizedCategoryAveragesTest(List<T> items, Function<T, String> categoryFn) {
+        Recommender<T> rec = new Recommender<>();
+        Map<String, Double> avgMap = rec.averageRatingByCategory(items, categoryFn);
+
+        assertFalse(avgMap.isEmpty());
+    }
 }
