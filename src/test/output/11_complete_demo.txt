@@ -9,6 +9,6 @@ User: Salma Mahmoud
 4. diversityScore():            13 unique
 5. partitionByRating():         High=20
 6. medianRating():              4.70
-7. compareSeqAndParallel():     0.30x speedup
+7. compareSeqAndParallel():     0.56x speedup
 8. parallelRatingSum():         94.10
 9. distinctTopNByCategory():    5 books

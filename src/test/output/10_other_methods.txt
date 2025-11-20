@@ -11,8 +11,8 @@ MEDIAN vs MEAN:
   Mean:   4.71
 
 PERFORMANCE COMPARISON:
-  Sequential: 1.454 ms
-  Parallel:   3.122 ms
+  Sequential: 1.254 ms
+  Parallel:   0.848 ms
 
 PARALLEL RATING SUM:
   Books:   185.80 (avg: 4.53)
