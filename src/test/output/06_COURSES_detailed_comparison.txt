@@ -1,0 +1,534 @@
+═══════════════════════════════════════════════════════
+COURSES - DETAILED COMPARISON (Top 5 per Strategy)
+═══════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+USER: Salma Mahmoud
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Relevance:
+  1. Deep Learning Specialization (AI, 4.9)
+  2. Introduction to Machine Learning (AI, 4.8)
+  3. Data Structures and Algorithms (Computer Science, 4.7)
+  4. Neural Networks (AI, 4.7)
+  5. Advanced Python Programming (Programming, 4.6)
+
+Rating:
+  1. Deep Learning Specialization (AI, 4.9)
+  2. Introduction to Machine Learning (AI, 4.8)
+  3. Data Structures and Algorithms (Computer Science, 4.7)
+  4. Neural Networks (AI, 4.7)
+  5. Web Development Bootcamp (Web Development, 4.6)
+
+GenreFocused:
+  1. Deep Learning Specialization (AI, 4.9)
+  2. Introduction to Machine Learning (AI, 4.8)
+  3. Data Structures and Algorithms (Computer Science, 4.7)
+  4. Neural Networks (AI, 4.7)
+  5. Advanced Python Programming (Programming, 4.6)
+
+Weighted:
+  1. Deep Learning Specialization (AI, 4.9)
+  2. Introduction to Machine Learning (AI, 4.8)
+  3. Data Structures and Algorithms (Computer Science, 4.7)
+  4. Neural Networks (AI, 4.7)
+  5. Advanced Python Programming (Programming, 4.6)
+
+Balanced:
+  1. Introduction to Machine Learning (AI, 4.8)
+  2. Data Structures and Algorithms (Computer Science, 4.7)
+  3. Web Development Bootcamp (Web Development, 4.6)
+  4. Database Systems (Computer Science, 4.5)
+  5. Cloud Computing Foundations (Cloud, 4.4)
+
+Popularity:
+  1. Deep Learning Specialization (AI, 4.9)
+  2. Introduction to Machine Learning (AI, 4.8)
+  3. Data Structures and Algorithms (Computer Science, 4.7)
+  4. Neural Networks (AI, 4.7)
+  5. Web Development Bootcamp (Web Development, 4.6)
+
+WeightedComposite:
+  1. Deep Learning Specialization (AI, 4.9)
+  2. Introduction to Machine Learning (AI, 4.8)
+  3. Data Structures and Algorithms (Computer Science, 4.7)
+  4. Neural Networks (AI, 4.7)
+  5. Advanced Python Programming (Programming, 4.6)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+USER: Omar Khalil
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Relevance:
+  1. Storytelling for Film & TV (Drama, 4.6)
+  2. Cybercrime & Digital Forensics (Crime, 4.6)
+  3. Acting Foundations (Drama, 4.5)
+  4. Film Directing: Emotional Narratives (Drama, 4.5)
+  5. Criminal Psychology (Crime, 4.5)
+
+Rating:
+  1. Deep Learning Specialization (AI, 4.9)
+  2. Introduction to Machine Learning (AI, 4.8)
+  3. Data Structures and Algorithms (Computer Science, 4.7)
+  4. Neural Networks (AI, 4.7)
+  5. Web Development Bootcamp (Web Development, 4.6)
+
+GenreFocused:
+  1. Storytelling for Film & TV (Drama, 4.6)
+  2. Cybercrime & Digital Forensics (Crime, 4.6)
+  3. Acting Foundations (Drama, 4.5)
+  4. Film Directing: Emotional Narratives (Drama, 4.5)
+  5. Criminal Psychology (Crime, 4.5)
+
+Weighted:
+  1. Storytelling for Film & TV (Drama, 4.6)
+  2. Cybercrime & Digital Forensics (Crime, 4.6)
+  3. Acting Foundations (Drama, 4.5)
+  4. Film Directing: Emotional Narratives (Drama, 4.5)
+  5. Criminal Psychology (Crime, 4.5)
+
+Balanced:
+  1. Introduction to Machine Learning (AI, 4.8)
+  2. Data Structures and Algorithms (Computer Science, 4.7)
+  3. Web Development Bootcamp (Web Development, 4.6)
+  4. Database Systems (Computer Science, 4.5)
+  5. Behavioral Economics (Economics, 4.1)
+
+Popularity:
+  1. Deep Learning Specialization (AI, 4.9)
+  2. Introduction to Machine Learning (AI, 4.8)
+  3. Data Structures and Algorithms (Computer Science, 4.7)
+  4. Neural Networks (AI, 4.7)
+  5. Web Development Bootcamp (Web Development, 4.6)
+
+WeightedComposite:
+  1. Storytelling for Film & TV (Drama, 4.6)
+  2. Cybercrime & Digital Forensics (Crime, 4.6)
+  3. Acting Foundations (Drama, 4.5)
+  4. Film Directing: Emotional Narratives (Drama, 4.5)
+  5. Criminal Psychology (Crime, 4.5)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+USER: Lina Ayyad
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Relevance:
+  1. Introduction to Behavioral Science (Behavioral Science, 4.3)
+  2. Entrepreneurship Essentials (Business, 4.3)
+  3. World History Overview (History, 4.2)
+  4. Modern Civilizations (History, 4.1)
+  5. Digital Marketing (Business, 4.0)
+
+Rating:
+  1. Deep Learning Specialization (AI, 4.9)
+  2. Introduction to Machine Learning (AI, 4.8)
+  3. Data Structures and Algorithms (Computer Science, 4.7)
+  4. Neural Networks (AI, 4.7)
+  5. Web Development Bootcamp (Web Development, 4.6)
+
+GenreFocused:
+  1. Introduction to Behavioral Science (Behavioral Science, 4.3)
+  2. Entrepreneurship Essentials (Business, 4.3)
+  3. World History Overview (History, 4.2)
+  4. Modern Civilizations (History, 4.1)
+  5. Digital Marketing (Business, 4.0)
+
+Weighted:
+  1. Introduction to Behavioral Science (Behavioral Science, 4.3)
+  2. Entrepreneurship Essentials (Business, 4.3)
+  3. World History Overview (History, 4.2)
+  4. Modern Civilizations (History, 4.1)
+  5. Digital Marketing (Business, 4.0)
+
+Balanced:
+  1. Introduction to Machine Learning (AI, 4.8)
+  2. Data Structures and Algorithms (Computer Science, 4.7)
+  3. Web Development Bootcamp (Web Development, 4.6)
+  4. Database Systems (Computer Science, 4.5)
+  5. Digital Marketing (Business, 4.0)
+
+Popularity:
+  1. Deep Learning Specialization (AI, 4.9)
+  2. Introduction to Machine Learning (AI, 4.8)
+  3. Data Structures and Algorithms (Computer Science, 4.7)
+  4. Neural Networks (AI, 4.7)
+  5. Web Development Bootcamp (Web Development, 4.6)
+
+WeightedComposite:
+  1. Introduction to Behavioral Science (Behavioral Science, 4.3)
+  2. Entrepreneurship Essentials (Business, 4.3)
+  3. World History Overview (History, 4.2)
+  4. Modern Civilizations (History, 4.1)
+  5. Digital Marketing (Business, 4.0)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+USER: Yousef Barakat
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Relevance:
+  1. Animation Fundamentals (Animation, 4.5)
+  2. Unity Game Engine Mastery (Game Development, 4.5)
+  3. Game Development Basics (Game Development, 4.4)
+  4. Deep Learning Specialization (AI, 4.9)
+  5. Introduction to Machine Learning (AI, 4.8)
+
+Rating:
+  1. Deep Learning Specialization (AI, 4.9)
+  2. Introduction to Machine Learning (AI, 4.8)
+  3. Data Structures and Algorithms (Computer Science, 4.7)
+  4. Neural Networks (AI, 4.7)
+  5. Web Development Bootcamp (Web Development, 4.6)
+
+GenreFocused:
+  1. Animation Fundamentals (Animation, 4.5)
+  2. Unity Game Engine Mastery (Game Development, 4.5)
+  3. Game Development Basics (Game Development, 4.4)
+  4. Introduction to Machine Learning (AI, 4.8)
+  5. Data Structures and Algorithms (Computer Science, 4.7)
+
+Weighted:
+  1. Animation Fundamentals (Animation, 4.5)
+  2. Unity Game Engine Mastery (Game Development, 4.5)
+  3. Game Development Basics (Game Development, 4.4)
+  4. Deep Learning Specialization (AI, 4.9)
+  5. Introduction to Machine Learning (AI, 4.8)
+
+Balanced:
+  1. Introduction to Machine Learning (AI, 4.8)
+  2. Data Structures and Algorithms (Computer Science, 4.7)
+  3. Web Development Bootcamp (Web Development, 4.6)
+  4. Database Systems (Computer Science, 4.5)
+  5. Deep Learning Specialization (AI, 4.9)
+
+Popularity:
+  1. Deep Learning Specialization (AI, 4.9)
+  2. Introduction to Machine Learning (AI, 4.8)
+  3. Data Structures and Algorithms (Computer Science, 4.7)
+  4. Neural Networks (AI, 4.7)
+  5. Web Development Bootcamp (Web Development, 4.6)
+
+WeightedComposite:
+  1. Animation Fundamentals (Animation, 4.5)
+  2. Unity Game Engine Mastery (Game Development, 4.5)
+  3. Game Development Basics (Game Development, 4.4)
+  4. Deep Learning Specialization (AI, 4.9)
+  5. Introduction to Machine Learning (AI, 4.8)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+USER: Maya Odeh
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Relevance:
+  1. Web Development Bootcamp (Web Development, 4.6)
+  2. Advanced Front-End Development (Web Development, 4.6)
+  3. Graphic Design Masterclass (Design, 4.4)
+  4. UI/UX Design (Design, 4.3)
+  5. Entrepreneurship Essentials (Business, 4.3)
+
+Rating:
+  1. Deep Learning Specialization (AI, 4.9)
+  2. Introduction to Machine Learning (AI, 4.8)
+  3. Data Structures and Algorithms (Computer Science, 4.7)
+  4. Neural Networks (AI, 4.7)
+  5. Web Development Bootcamp (Web Development, 4.6)
+
+GenreFocused:
+  1. Web Development Bootcamp (Web Development, 4.6)
+  2. Advanced Front-End Development (Web Development, 4.6)
+  3. Graphic Design Masterclass (Design, 4.4)
+  4. UI/UX Design (Design, 4.3)
+  5. Entrepreneurship Essentials (Business, 4.3)
+
+Weighted:
+  1. Web Development Bootcamp (Web Development, 4.6)
+  2. Advanced Front-End Development (Web Development, 4.6)
+  3. Graphic Design Masterclass (Design, 4.4)
+  4. UI/UX Design (Design, 4.3)
+  5. Entrepreneurship Essentials (Business, 4.3)
+
+Balanced:
+  1. Introduction to Machine Learning (AI, 4.8)
+  2. Data Structures and Algorithms (Computer Science, 4.7)
+  3. Web Development Bootcamp (Web Development, 4.6)
+  4. Database Systems (Computer Science, 4.5)
+  5. Creative Writing Basics (Arts, 4.2)
+
+Popularity:
+  1. Deep Learning Specialization (AI, 4.9)
+  2. Introduction to Machine Learning (AI, 4.8)
+  3. Data Structures and Algorithms (Computer Science, 4.7)
+  4. Neural Networks (AI, 4.7)
+  5. Web Development Bootcamp (Web Development, 4.6)
+
+WeightedComposite:
+  1. Web Development Bootcamp (Web Development, 4.6)
+  2. Advanced Front-End Development (Web Development, 4.6)
+  3. Graphic Design Masterclass (Design, 4.4)
+  4. UI/UX Design (Design, 4.3)
+  5. Entrepreneurship Essentials (Business, 4.3)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+USER: Ahmad Tamer
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Relevance:
+  1. Deep Learning Specialization (AI, 4.9)
+  2. Introduction to Machine Learning (AI, 4.8)
+  3. Data Structures and Algorithms (Computer Science, 4.7)
+  4. Neural Networks (AI, 4.7)
+  5. Ethical Hacking (Cybersecurity, 4.6)
+
+Rating:
+  1. Deep Learning Specialization (AI, 4.9)
+  2. Introduction to Machine Learning (AI, 4.8)
+  3. Data Structures and Algorithms (Computer Science, 4.7)
+  4. Neural Networks (AI, 4.7)
+  5. Web Development Bootcamp (Web Development, 4.6)
+
+GenreFocused:
+  1. Deep Learning Specialization (AI, 4.9)
+  2. Introduction to Machine Learning (AI, 4.8)
+  3. Data Structures and Algorithms (Computer Science, 4.7)
+  4. Neural Networks (AI, 4.7)
+  5. Ethical Hacking (Cybersecurity, 4.6)
+
+Weighted:
+  1. Deep Learning Specialization (AI, 4.9)
+  2. Introduction to Machine Learning (AI, 4.8)
+  3. Data Structures and Algorithms (Computer Science, 4.7)
+  4. Neural Networks (AI, 4.7)
+  5. Ethical Hacking (Cybersecurity, 4.6)
+
+Balanced:
+  1. Introduction to Machine Learning (AI, 4.8)
+  2. Data Structures and Algorithms (Computer Science, 4.7)
+  3. Web Development Bootcamp (Web Development, 4.6)
+  4. Database Systems (Computer Science, 4.5)
+  5. Cloud Computing Foundations (Cloud, 4.4)
+
+Popularity:
+  1. Deep Learning Specialization (AI, 4.9)
+  2. Introduction to Machine Learning (AI, 4.8)
+  3. Data Structures and Algorithms (Computer Science, 4.7)
+  4. Neural Networks (AI, 4.7)
+  5. Web Development Bootcamp (Web Development, 4.6)
+
+WeightedComposite:
+  1. Deep Learning Specialization (AI, 4.9)
+  2. Introduction to Machine Learning (AI, 4.8)
+  3. Data Structures and Algorithms (Computer Science, 4.7)
+  4. Neural Networks (AI, 4.7)
+  5. Ethical Hacking (Cybersecurity, 4.6)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+USER: Rana Haddad
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Relevance:
+  1. Animation Fundamentals (Animation, 4.5)
+  2. Emotional Storytelling Techniques (Romance, 4.5)
+  3. Romantic Fiction Writing (Romance, 4.4)
+  4. Character Chemistry & Relationships (Romance, 4.3)
+  5. Creative Writing Basics (Arts, 4.2)
+
+Rating:
+  1. Deep Learning Specialization (AI, 4.9)
+  2. Introduction to Machine Learning (AI, 4.8)
+  3. Data Structures and Algorithms (Computer Science, 4.7)
+  4. Neural Networks (AI, 4.7)
+  5. Web Development Bootcamp (Web Development, 4.6)
+
+GenreFocused:
+  1. Animation Fundamentals (Animation, 4.5)
+  2. Emotional Storytelling Techniques (Romance, 4.5)
+  3. Romantic Fiction Writing (Romance, 4.4)
+  4. Character Chemistry & Relationships (Romance, 4.3)
+  5. Creative Writing Basics (Arts, 4.2)
+
+Weighted:
+  1. Animation Fundamentals (Animation, 4.5)
+  2. Emotional Storytelling Techniques (Romance, 4.5)
+  3. Romantic Fiction Writing (Romance, 4.4)
+  4. Character Chemistry & Relationships (Romance, 4.3)
+  5. Creative Writing Basics (Arts, 4.2)
+
+Balanced:
+  1. Introduction to Machine Learning (AI, 4.8)
+  2. Data Structures and Algorithms (Computer Science, 4.7)
+  3. Web Development Bootcamp (Web Development, 4.6)
+  4. Database Systems (Computer Science, 4.5)
+  5. Creative Writing Basics (Arts, 4.2)
+
+Popularity:
+  1. Deep Learning Specialization (AI, 4.9)
+  2. Introduction to Machine Learning (AI, 4.8)
+  3. Data Structures and Algorithms (Computer Science, 4.7)
+  4. Neural Networks (AI, 4.7)
+  5. Web Development Bootcamp (Web Development, 4.6)
+
+WeightedComposite:
+  1. Animation Fundamentals (Animation, 4.5)
+  2. Emotional Storytelling Techniques (Romance, 4.5)
+  3. Romantic Fiction Writing (Romance, 4.4)
+  4. Character Chemistry & Relationships (Romance, 4.3)
+  5. Creative Writing Basics (Arts, 4.2)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+USER: Faris Salem
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Relevance:
+  1. Financial Markets (Finance, 4.5)
+  2. Entrepreneurship Essentials (Business, 4.3)
+  3. Data Visualization (Data Science, 4.2)
+  4. Personal Finance Essentials (Finance, 4.2)
+  5. Behavioral Economics (Economics, 4.1)
+
+Rating:
+  1. Deep Learning Specialization (AI, 4.9)
+  2. Introduction to Machine Learning (AI, 4.8)
+  3. Data Structures and Algorithms (Computer Science, 4.7)
+  4. Neural Networks (AI, 4.7)
+  5. Web Development Bootcamp (Web Development, 4.6)
+
+GenreFocused:
+  1. Financial Markets (Finance, 4.5)
+  2. Entrepreneurship Essentials (Business, 4.3)
+  3. Data Visualization (Data Science, 4.2)
+  4. Personal Finance Essentials (Finance, 4.2)
+  5. Behavioral Economics (Economics, 4.1)
+
+Weighted:
+  1. Financial Markets (Finance, 4.5)
+  2. Entrepreneurship Essentials (Business, 4.3)
+  3. Data Visualization (Data Science, 4.2)
+  4. Personal Finance Essentials (Finance, 4.2)
+  5. Behavioral Economics (Economics, 4.1)
+
+Balanced:
+  1. Introduction to Machine Learning (AI, 4.8)
+  2. Data Structures and Algorithms (Computer Science, 4.7)
+  3. Web Development Bootcamp (Web Development, 4.6)
+  4. Database Systems (Computer Science, 4.5)
+  5. Behavioral Economics (Economics, 4.1)
+
+Popularity:
+  1. Deep Learning Specialization (AI, 4.9)
+  2. Introduction to Machine Learning (AI, 4.8)
+  3. Data Structures and Algorithms (Computer Science, 4.7)
+  4. Neural Networks (AI, 4.7)
+  5. Web Development Bootcamp (Web Development, 4.6)
+
+WeightedComposite:
+  1. Financial Markets (Finance, 4.5)
+  2. Entrepreneurship Essentials (Business, 4.3)
+  3. Data Visualization (Data Science, 4.2)
+  4. Personal Finance Essentials (Finance, 4.2)
+  5. Behavioral Economics (Economics, 4.1)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+USER: Nour Zidan
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Relevance:
+  1. Deep Learning Specialization (AI, 4.9)
+  2. Introduction to Machine Learning (AI, 4.8)
+  3. Data Structures and Algorithms (Computer Science, 4.7)
+  4. Neural Networks (AI, 4.7)
+  5. Advanced Python Programming (Programming, 4.6)
+
+Rating:
+  1. Deep Learning Specialization (AI, 4.9)
+  2. Introduction to Machine Learning (AI, 4.8)
+  3. Data Structures and Algorithms (Computer Science, 4.7)
+  4. Neural Networks (AI, 4.7)
+  5. Web Development Bootcamp (Web Development, 4.6)
+
+GenreFocused:
+  1. Deep Learning Specialization (AI, 4.9)
+  2. Introduction to Machine Learning (AI, 4.8)
+  3. Data Structures and Algorithms (Computer Science, 4.7)
+  4. Neural Networks (AI, 4.7)
+  5. Advanced Python Programming (Programming, 4.6)
+
+Weighted:
+  1. Deep Learning Specialization (AI, 4.9)
+  2. Introduction to Machine Learning (AI, 4.8)
+  3. Data Structures and Algorithms (Computer Science, 4.7)
+  4. Neural Networks (AI, 4.7)
+  5. Advanced Python Programming (Programming, 4.6)
+
+Balanced:
+  1. Introduction to Machine Learning (AI, 4.8)
+  2. Data Structures and Algorithms (Computer Science, 4.7)
+  3. Web Development Bootcamp (Web Development, 4.6)
+  4. Database Systems (Computer Science, 4.5)
+  5. Cloud Computing Foundations (Cloud, 4.4)
+
+Popularity:
+  1. Deep Learning Specialization (AI, 4.9)
+  2. Introduction to Machine Learning (AI, 4.8)
+  3. Data Structures and Algorithms (Computer Science, 4.7)
+  4. Neural Networks (AI, 4.7)
+  5. Web Development Bootcamp (Web Development, 4.6)
+
+WeightedComposite:
+  1. Deep Learning Specialization (AI, 4.9)
+  2. Introduction to Machine Learning (AI, 4.8)
+  3. Data Structures and Algorithms (Computer Science, 4.7)
+  4. Neural Networks (AI, 4.7)
+  5. Advanced Python Programming (Programming, 4.6)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+USER: Hani Issa
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Relevance:
+  1. Software Architecture Fundamentals (Software Engineering, 4.6)
+  2. Time Management Mastery (Productivity, 4.4)
+  3. Graphic Design Masterclass (Design, 4.4)
+  4. UI/UX Design (Design, 4.3)
+  5. Architectural Design Foundations (Architecture, 4.3)
+
+Rating:
+  1. Deep Learning Specialization (AI, 4.9)
+  2. Introduction to Machine Learning (AI, 4.8)
+  3. Data Structures and Algorithms (Computer Science, 4.7)
+  4. Neural Networks (AI, 4.7)
+  5. Web Development Bootcamp (Web Development, 4.6)
+
+GenreFocused:
+  1. Software Architecture Fundamentals (Software Engineering, 4.6)
+  2. Time Management Mastery (Productivity, 4.4)
+  3. Graphic Design Masterclass (Design, 4.4)
+  4. UI/UX Design (Design, 4.3)
+  5. Architectural Design Foundations (Architecture, 4.3)
+
+Weighted:
+  1. Software Architecture Fundamentals (Software Engineering, 4.6)
+  2. Time Management Mastery (Productivity, 4.4)
+  3. Graphic Design Masterclass (Design, 4.4)
+  4. UI/UX Design (Design, 4.3)
+  5. Architectural Design Foundations (Architecture, 4.3)
+
+Balanced:
+  1. Introduction to Machine Learning (AI, 4.8)
+  2. Data Structures and Algorithms (Computer Science, 4.7)
+  3. Web Development Bootcamp (Web Development, 4.6)
+  4. Database Systems (Computer Science, 4.5)
+  5. Deep Learning Specialization (AI, 4.9)
+
+Popularity:
+  1. Deep Learning Specialization (AI, 4.9)
+  2. Introduction to Machine Learning (AI, 4.8)
+  3. Data Structures and Algorithms (Computer Science, 4.7)
+  4. Neural Networks (AI, 4.7)
+  5. Web Development Bootcamp (Web Development, 4.6)
+
+WeightedComposite:
+  1. Software Architecture Fundamentals (Software Engineering, 4.6)
+  2. Time Management Mastery (Productivity, 4.4)
+  3. Graphic Design Masterclass (Design, 4.4)
+  4. UI/UX Design (Design, 4.3)
+  5. Architectural Design Foundations (Architecture, 4.3)
+

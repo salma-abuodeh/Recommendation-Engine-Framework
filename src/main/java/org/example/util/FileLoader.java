@@ -71,17 +71,22 @@ public final class FileLoader {
             return lines.skip(1)
                     .map(l -> l.split(","))  // CSV fields
                     .filter(a -> a.length >= 4)
-                    .map(a -> new User(
-                            a[0].trim(),
-                            a[1].trim(),
-                            Arrays.stream(a[2].trim()
-                                    .replace("\"", "")
-                                        .split("\\|"))
+                    .map(a -> {
+                        String id = a[0].trim();
+                        String name = a[1].trim();
+
+                        double minRating = Double.parseDouble(a[2].trim());
+
+                        List<String> genres = Arrays.stream(
+                                        a[3].replace("\"", "").split("\\|")
+                                )
                                 .map(String::trim)
-                                .toList(),
-                        Double.parseDouble(a[3].trim())
-                ))
-                .collect(Collectors.toList());
+                                .toList();
+
+                        return new User(id, name, genres, minRating);
+                    })
+                    .collect(Collectors.toList());
+        }
     }
-}
+
 }

@@ -27,16 +27,13 @@ public class Course extends Item {
 
     @Override
     public double relevance(User user) {
-        double score = getRating();
-        if (user == null) return score;
+        double score = 0;
 
-        if (user.getPreferredGenres() != null && user.getPreferredGenres().contains(category)) {
-            score += 1.0;
+        if (user.getPreferredGenres().contains(this.getCategory())) {
+            score += 5;
         }
 
-        if (user.getMinRating() > getRating()) {
-            score -= 1.0;
-        }
+        score += this.getRating();
 
         return score;
     }
