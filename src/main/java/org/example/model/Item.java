@@ -1,7 +1,10 @@
 package org.example.model;
 
 
-public abstract class Item {
+import java.io.Serializable;
+
+public abstract class Item implements Serializable {
+    private static final long serialVersionUID = 1L;
     private final String id;
     private final String title;
     private final double rating; // average rating

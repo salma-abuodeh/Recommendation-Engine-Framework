@@ -1,7 +1,10 @@
 package org.example.model;
 
-public class Movie extends Item {
+import java.io.Serializable;
 
+public class Movie extends Item implements Serializable {
+
+    private static final long serialVersionUID = 1L;
     private String director;
     private int duration; // in minutes
     private String genre;

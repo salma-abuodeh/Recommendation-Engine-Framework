@@ -1,7 +1,9 @@
 package org.example.model;
 
-public class Course extends Item {
+import java.io.Serializable;
 
+public class Course extends Item implements Serializable {
+    private static final long serialVersionUID = 1L;
     private final String instructor;
     private final String difficulty;
     private final String category;
