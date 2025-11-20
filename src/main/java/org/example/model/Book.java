@@ -1,6 +1,10 @@
 package org.example.model;
 
-public class Book extends Item {
+import java.io.Serializable;
+
+public class Book extends Item implements Serializable {
+
+    private static final long serialVersionUID = 1L;
     private final String author;
     private final String genre;
 
