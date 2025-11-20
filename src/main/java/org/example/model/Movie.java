@@ -38,20 +38,19 @@ public class Movie extends Item {
         this.genre = genre;
     }
 
-    // Relevance score based on user's preferences
+
+
     @Override
     public double relevance(User user) {
-         double base = getRating();
-        if(user == null)
-            return base;
-        if (user.getPreferredGenres().contains(genre)) {
-            base *= 1.2; // boost if user's preferred genre
+        double score = 0;
+        if (user.getPreferredGenres().contains(this.getGenre())) {
+            score += 5;
         }
-        if (getRating() < user.getMinRating()) {
-            base *= 0.8; // reduce if rating below threshold
-        }
-        return base;
+        score += this.getRating();
+
+        return score;
     }
+
 
     @Override
     public String toString() {

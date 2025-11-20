@@ -1,0 +1,134 @@
+═══════════════════════════════════════════════════════
+BOOKS - ALL 7 STRATEGIES × ALL 10 USERS
+═══════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+USER: Salma Mahmoud (U001)
+Preferences: [Programming, AI, Cloud, Computer Science]
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1-Relevance         : Effective Java, The Pragmatic Programmer, Artificial Intelligence: A Modern Approach
+2-RatingBased       : Effective Java, The Pragmatic Programmer, 1984
+3-GenreFocused      : Effective Java, The Pragmatic Programmer, Artificial Intelligence: A Modern Approach
+4-Weighted          : Effective Java, The Pragmatic Programmer, Artificial Intelligence: A Modern Approach
+5-Balanced          : The Pragmatic Programmer, Effective Java, Clean Code
+6-Popularity        : Effective Java, The Pragmatic Programmer, 1984
+7-CompositeWeighted : Effective Java, The Pragmatic Programmer, Artificial Intelligence: A Modern Approach
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+USER: Omar Khalil (U002)
+Preferences: [Drama, Crime, Romance, Business, Economics]
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1-Relevance         : Pride and Prejudice, The Kite Runner, Gone Girl
+2-RatingBased       : Effective Java, The Pragmatic Programmer, 1984
+3-GenreFocused      : Pride and Prejudice, The Kite Runner, Gone Girl
+4-Weighted          : Pride and Prejudice, The Kite Runner, Gone Girl
+5-Balanced          : The Pragmatic Programmer, Effective Java, Clean Code
+6-Popularity        : Effective Java, The Pragmatic Programmer, 1984
+7-CompositeWeighted : Pride and Prejudice, The Kite Runner, Gone Girl
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+USER: Lina Ayyad (U003)
+Preferences: [Classic, Business, History, Behavioral Science]
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1-Relevance         : Sapiens, Thinking Fast and Slow, To Kill a Mockingbird
+2-RatingBased       : Effective Java, The Pragmatic Programmer, 1984
+3-GenreFocused      : Sapiens, Thinking Fast and Slow, To Kill a Mockingbird
+4-Weighted          : Sapiens, Thinking Fast and Slow, To Kill a Mockingbird
+5-Balanced          : The Pragmatic Programmer, Effective Java, Clean Code
+6-Popularity        : Effective Java, The Pragmatic Programmer, 1984
+7-CompositeWeighted : Sapiens, Thinking Fast and Slow, To Kill a Mockingbird
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+USER: Yousef Barakat (U004)
+Preferences: [Action, Sci-Fi, Animation, Game Development]
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1-Relevance         : Space Odyssey Volume 2, Dune, Howl's Moving Castle
+2-RatingBased       : Effective Java, The Pragmatic Programmer, 1984
+3-GenreFocused      : Space Odyssey Volume 2, Dune, Howl's Moving Castle
+4-Weighted          : Space Odyssey Volume 2, Dune, Howl's Moving Castle
+5-Balanced          : The Pragmatic Programmer, Effective Java, Clean Code
+6-Popularity        : Effective Java, The Pragmatic Programmer, 1984
+7-CompositeWeighted : Space Odyssey Volume 2, Dune, Howl's Moving Castle
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+USER: Maya Odeh (U005)
+Preferences: [Arts, Business, Web Development, Design]
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1-Relevance         : The Design of Everyday Things, The Story of Art, JavaScript and JQuery
+2-RatingBased       : Effective Java, The Pragmatic Programmer, 1984
+3-GenreFocused      : The Design of Everyday Things, The Story of Art, JavaScript and JQuery
+4-Weighted          : The Design of Everyday Things, The Story of Art, JavaScript and JQuery
+5-Balanced          : The Pragmatic Programmer, Effective Java, Clean Code
+6-Popularity        : Effective Java, The Pragmatic Programmer, 1984
+7-CompositeWeighted : The Design of Everyday Things, The Story of Art, JavaScript and JQuery
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+USER: Ahmad Tamer (U006)
+Preferences: [AI, Computer Science, Cloud, Cybersecurity]
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1-Relevance         : Artificial Intelligence: A Modern Approach, Introduction to Algorithms, Deep Learning
+2-RatingBased       : Effective Java, The Pragmatic Programmer, 1984
+3-GenreFocused      : Artificial Intelligence: A Modern Approach, Introduction to Algorithms, Deep Learning
+4-Weighted          : Artificial Intelligence: A Modern Approach, Introduction to Algorithms, Deep Learning
+5-Balanced          : The Pragmatic Programmer, Effective Java, Clean Code
+6-Popularity        : Effective Java, The Pragmatic Programmer, 1984
+7-CompositeWeighted : Artificial Intelligence: A Modern Approach, Introduction to Algorithms, Deep Learning
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+USER: Rana Haddad (U007)
+Preferences: [Animation, Romance, Arts, Classic]
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1-Relevance         : Pride and Prejudice, Howl's Moving Castle, The Story of Art
+2-RatingBased       : Effective Java, The Pragmatic Programmer, 1984
+3-GenreFocused      : Pride and Prejudice, Howl's Moving Castle, The Story of Art
+4-Weighted          : Pride and Prejudice, Howl's Moving Castle, The Story of Art
+5-Balanced          : The Pragmatic Programmer, Effective Java, Clean Code
+6-Popularity        : Effective Java, The Pragmatic Programmer, 1984
+7-CompositeWeighted : Pride and Prejudice, Howl's Moving Castle, The Story of Art
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+USER: Faris Salem (U008)
+Preferences: [Economics, Business, Finance, Data Science]
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1-Relevance         : The Psychology of Money, Freakonomics, The Lean Startup
+2-RatingBased       : Effective Java, The Pragmatic Programmer, 1984
+3-GenreFocused      : The Psychology of Money, Freakonomics, The Lean Startup
+4-Weighted          : The Psychology of Money, Freakonomics, The Lean Startup
+5-Balanced          : The Pragmatic Programmer, Effective Java, Clean Code
+6-Popularity        : Effective Java, The Pragmatic Programmer, 1984
+7-CompositeWeighted : The Psychology of Money, Freakonomics, The Lean Startup
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+USER: Nour Zidan (U009)
+Preferences: [AI, Programming, Cloud, Computer Science]
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1-Relevance         : Effective Java, The Pragmatic Programmer, Artificial Intelligence: A Modern Approach
+2-RatingBased       : Effective Java, The Pragmatic Programmer, 1984
+3-GenreFocused      : Effective Java, The Pragmatic Programmer, Artificial Intelligence: A Modern Approach
+4-Weighted          : Effective Java, The Pragmatic Programmer, Artificial Intelligence: A Modern Approach
+5-Balanced          : The Pragmatic Programmer, Effective Java, Clean Code
+6-Popularity        : Effective Java, The Pragmatic Programmer, 1984
+7-CompositeWeighted : Effective Java, The Pragmatic Programmer, Artificial Intelligence: A Modern Approach
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+USER: Hani Issa (U010)
+Preferences: [Architecture, Software Engineering, Productivity, Design]
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1-Relevance         : Design Patterns, The Design of Everyday Things, Refactoring
+2-RatingBased       : Effective Java, The Pragmatic Programmer, 1984
+3-GenreFocused      : Design Patterns, The Design of Everyday Things, Refactoring
+4-Weighted          : Design Patterns, The Design of Everyday Things, Refactoring
+5-Balanced          : The Pragmatic Programmer, Effective Java, Clean Code
+6-Popularity        : Effective Java, The Pragmatic Programmer, 1984
+7-CompositeWeighted : Design Patterns, The Design of Everyday Things, Refactoring
+

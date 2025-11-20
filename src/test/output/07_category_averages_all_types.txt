@@ -1,0 +1,254 @@
+═══════════════════════════════════════════════════════
+CATEGORY AVERAGES - ALL ITEM TYPES × ALL USERS
+═══════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+USER: Salma Mahmoud
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+BOOKS:
+  Dystopian                : 4.80
+  Programming              : 4.80
+  Sci-Fi                   : 4.75
+  Computer Science         : 4.75
+  Fantasy                  : 4.75
+
+MOVIES:
+  Crime                    : 4.90
+  Fantasy                  : 4.90
+  Thriller                 : 4.80
+  Animation                : 4.80
+  Sci-Fi                   : 4.70
+
+COURSES:
+  AI                       : 4.80
+  Drama                    : 4.60
+  Software Engineering     : 4.60
+  Crime                    : 4.60
+  Cybersecurity            : 4.60
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+USER: Omar Khalil
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+BOOKS:
+  Dystopian                : 4.80
+  Programming              : 4.80
+  Sci-Fi                   : 4.75
+  Computer Science         : 4.75
+  AI                       : 4.75
+
+MOVIES:
+  Action                   : 4.90
+  Fantasy                  : 4.90
+  Thriller                 : 4.80
+  Animation                : 4.80
+  Sci-Fi                   : 4.70
+
+COURSES:
+  AI                       : 4.90
+  Drama                    : 4.46
+  Crime                    : 4.40
+  Romance                  : 4.30
+  Business                 : 4.15
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+USER: Lina Ayyad
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+BOOKS:
+  Dystopian                : 4.80
+  Programming              : 4.80
+  Sci-Fi                   : 4.75
+  Computer Science         : 4.75
+  AI                       : 4.75
+
+MOVIES:
+  Crime                    : 4.90
+  Fantasy                  : 4.90
+  Thriller                 : 4.80
+  Animation                : 4.80
+  Sci-Fi                   : 4.70
+
+COURSES:
+  AI                       : 4.80
+  Drama                    : 4.60
+  Software Engineering     : 4.60
+  Crime                    : 4.60
+  Computer Science         : 4.60
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+USER: Yousef Barakat
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+BOOKS:
+  Dystopian                : 4.80
+  Programming              : 4.80
+  Computer Science         : 4.75
+  Fantasy                  : 4.75
+  AI                       : 4.70
+
+MOVIES:
+  Crime                    : 4.90
+  Fantasy                  : 4.90
+  Thriller                 : 4.80
+  Sci-Fi                   : 4.70
+  Action                   : 4.70
+
+COURSES:
+  AI                       : 4.80
+  Cybersecurity            : 4.60
+  Software Engineering     : 4.60
+  Crime                    : 4.60
+  Computer Science         : 4.60
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+USER: Maya Odeh
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+BOOKS:
+  Dystopian                : 4.80
+  Programming              : 4.80
+  Sci-Fi                   : 4.75
+  Computer Science         : 4.75
+  AI                       : 4.75
+
+MOVIES:
+  Action                   : 4.90
+  Crime                    : 4.90
+  Fantasy                  : 4.90
+  Thriller                 : 4.80
+  Animation                : 4.80
+
+COURSES:
+  AI                       : 4.80
+  Drama                    : 4.60
+  Software Engineering     : 4.60
+  Crime                    : 4.60
+  Computer Science         : 4.60
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+USER: Ahmad Tamer
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+BOOKS:
+  Dystopian                : 4.80
+  Programming              : 4.80
+  Sci-Fi                   : 4.75
+  Computer Science         : 4.75
+  Fantasy                  : 4.75
+
+MOVIES:
+  Crime                    : 4.90
+  Fantasy                  : 4.90
+  Thriller                 : 4.80
+  Sci-Fi                   : 4.70
+  Action                   : 4.70
+
+COURSES:
+  AI                       : 4.80
+  Drama                    : 4.60
+  Software Engineering     : 4.60
+  Crime                    : 4.60
+  Web Development          : 4.60
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+USER: Rana Haddad
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+BOOKS:
+  Dystopian                : 4.80
+  Programming              : 4.80
+  Sci-Fi                   : 4.75
+  Computer Science         : 4.75
+  AI                       : 4.75
+
+MOVIES:
+  Action                   : 4.90
+  Crime                    : 4.90
+  Fantasy                  : 4.90
+  Drama                    : 4.80
+  Thriller                 : 4.80
+
+COURSES:
+  AI                       : 4.80
+  Drama                    : 4.60
+  Software Engineering     : 4.60
+  Crime                    : 4.60
+  Computer Science         : 4.60
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+USER: Faris Salem
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+BOOKS:
+  Dystopian                : 4.80
+  Programming              : 4.80
+  Sci-Fi                   : 4.75
+  Computer Science         : 4.75
+  AI                       : 4.75
+
+MOVIES:
+  Crime                    : 4.90
+  Fantasy                  : 4.90
+  Thriller                 : 4.80
+  Sci-Fi                   : 4.70
+  Action                   : 4.70
+
+COURSES:
+  AI                       : 4.80
+  Drama                    : 4.60
+  Software Engineering     : 4.60
+  Crime                    : 4.60
+  Computer Science         : 4.60
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+USER: Nour Zidan
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+BOOKS:
+  Dystopian                : 4.80
+  Programming              : 4.80
+  Sci-Fi                   : 4.75
+  Computer Science         : 4.75
+  Fantasy                  : 4.75
+
+MOVIES:
+  Crime                    : 4.90
+  Fantasy                  : 4.90
+  Thriller                 : 4.80
+  Animation                : 4.80
+  Sci-Fi                   : 4.70
+
+COURSES:
+  AI                       : 4.80
+  Drama                    : 4.60
+  Software Engineering     : 4.60
+  Crime                    : 4.60
+  Cybersecurity            : 4.60
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+USER: Hani Issa
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+BOOKS:
+  Dystopian                : 4.80
+  Programming              : 4.80
+  Sci-Fi                   : 4.75
+  Computer Science         : 4.75
+  AI                       : 4.75
+
+MOVIES:
+  Crime                    : 4.90
+  Fantasy                  : 4.90
+  Thriller                 : 4.80
+  Animation                : 4.80
+  Action                   : 4.70
+
+COURSES:
+  AI                       : 4.80
+  Drama                    : 4.60
+  Crime                    : 4.60
+  Computer Science         : 4.60
+  Programming              : 4.60
+

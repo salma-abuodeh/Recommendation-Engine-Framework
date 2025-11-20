@@ -1,0 +1,20 @@
+═══════════════════════════════════════════════════════
+OTHER RECOMMENDER METHODS
+═══════════════════════════════════════════════════════
+
+PARTITION BY RATING (User: Salma Mahmoud):
+  High (>= 4.5): 20
+  Low  (<  4.5): 0
+
+MEDIAN vs MEAN:
+  Median: 4.70
+  Mean:   4.71
+
+PERFORMANCE COMPARISON:
+  Sequential: 1.454 ms
+  Parallel:   3.122 ms
+
+PARALLEL RATING SUM:
+  Books:   185.80 (avg: 4.53)
+  Movies:  218.30 (avg: 4.37)
+  Courses: 249.40 (avg: 4.38)
