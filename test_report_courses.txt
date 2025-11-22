@@ -1,3 +1,0 @@
-Recommendations for user user-course
-Course{id=C001, title='Machine Learning', instructor='Andrew Ng', difficulty='Intermediate', category='AI', rating=4.8}
-Course{id=C002, title='Databases', instructor='Jennifer Widom', difficulty='Intermediate', category='Computer Science', rating=4.5}

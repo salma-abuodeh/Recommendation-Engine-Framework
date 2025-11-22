@@ -622,47 +622,54 @@ recommendation-engine/
 │   │       ├── courses.csv                   # 20 courses dataset
 │   │       └── users.csv                     # 10 users dataset
 │   └── test/
-│       ├── java/org/example/
-│       │   ├── model/                        # Model unit tests
-│       │   │   ├── BookTest.java
-│       │   │   ├── MovieTest.java
-│       │   │   ├── CourseTest.java
-│       │   │   └── UserTest.java
-│       │   ├── service/                      # Recommender tests
-│       │   │   ├── ComprehensiveRecommenderTest.java
-│       │   │   └── RecommenderTest.java
-│       │   ├── strategy/                     # Strategy tests (8 strategies)
-│       │   │   ├── RelevanceStrategyTest.java
-│       │   │   ├── RatingBasedStrategyTest.java
-│       │   │   ├── GenreFocusedStrategyTest.java
-│       │   │   ├── WeightedStrategyTest.java
-│       │   │   ├── BalancedStrategyTest.java
-│       │   │   ├── PopularityStrategyTest.java
-│       │   │   ├── WeightedCompositeScoringStrategyTest.java
-│       │   │   └── ScoringStrategyTest.java
-│       │   └── util/                         # Utility tests
-│       │       ├── ComparatorsTest.java
-│       │       ├── FileLoaderTest.java
-│       │       ├── FileWriterTest.java
-│       │       ├── ParallelLoaderTest.java
-│       │       ├── RepositoryTest.java
-│       │       └── UserRepositoryTest.java
-│       └── output/                           # Generated test reports
-│           ├── 01_BOOKS_all_strategies_all_users.txt
-│           ├── 02_MOVIES_all_strategies_all_users.txt
-│           ├── 03_COURSES_all_strategies_all_users.txt
-│           ├── 04_BOOKS_detailed_comparison.txt
-│           ├── 05_MOVIES_detailed_comparison.txt
-│           ├── 06_COURSES_detailed_comparison.txt
-│           ├── 07_category_averages_all_types.txt
-│           ├── 08_statistics_all_types.txt
-│           ├── 09_diversity_all_types.txt
-│           ├── 10_other_methods.txt
-│           ├── 11_complete_demo.txt
-│           └── 12_MASTER_SUMMARY.txt
-├── docs/
-│   └── apidocs/                              # Generated Javadoc
-│       └── index.html
+│       └── java/org/example/
+│           ├── model/                        # Model unit tests
+│           │   ├── BookTest.java
+│           │   ├── MovieTest.java
+│           │   ├── CourseTest.java
+│           │   └── UserTest.java
+│           ├── service/                      # Recommender tests
+│           │   ├── ComprehensiveRecommenderTest.java
+│           │   └── RecommenderTest.java
+│           ├── strategy/                     # Strategy tests (8 strategies)
+│           │   ├── RelevanceStrategyTest.java
+│           │   ├── RatingBasedStrategyTest.java
+│           │   ├── GenreFocusedStrategyTest.java
+│           │   ├── WeightedStrategyTest.java
+│           │   ├── BalancedStrategyTest.java
+│           │   ├── PopularityStrategyTest.java
+│           │   ├── WeightedCompositeScoringStrategyTest.java
+│           │   └── ScoringStrategyTest.java
+│           └── util/                         # Utility tests
+│               ├── ComparatorsTest.java
+│               ├── FileLoaderTest.java
+│               ├── FileWriterTest.java
+│               ├── ParallelLoaderTest.java
+│               ├── RepositoryTest.java
+│               └── UserRepositoryTest.java
+├── target/                                   # Maven build output
+│   ├── classes/                              # Compiled main classes
+│   ├── test-classes/                         # Compiled test classes
+│   └── test-output/                          # Generated test reports
+│       ├── comprehensive/                    # ComprehensiveRecommenderTest outputs
+│       │   ├── 01_BOOKS_all_strategies_all_users.txt
+│       │   ├── 02_MOVIES_all_strategies_all_users.txt
+│       │   ├── 03_COURSES_all_strategies_all_users.txt
+│       │   ├── 04_BOOKS_detailed_comparison.txt
+│       │   ├── 05_MOVIES_detailed_comparison.txt
+│       │   ├── 06_COURSES_detailed_comparison.txt
+│       │   ├── 07_category_averages_all_types.txt
+│       │   ├── 08_statistics_all_types.txt
+│       │   ├── 09_diversity_all_types.txt
+│       │   ├── 10_other_methods.txt
+│       │   ├── 11_complete_demo.txt
+│       │   └── 12_MASTER_SUMMARY.txt
+│       └── filewriter/                       # FileWriterTest outputs
+│           ├── test_report_books.txt
+│           ├── test_report_courses.txt
+│           ├── test_report_empty.txt
+│           ├── test_report_movies.txt
+│           └── test_report_users.txt
 ├── img.png                                   # Class diagram
 ├── img_1.png                                 # Sequence diagram
 ├── pom.xml                                   # Maven configuration
