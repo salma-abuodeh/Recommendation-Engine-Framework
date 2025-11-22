@@ -1,3 +1,0 @@
-Recommendations for user user-movie
-Movie{id=M001, title='Inception', director='Nolan', genre='Sci-Fi', duration=148, rating=4.8}
-Movie{id=M002, title='Interstellar', director='Nolan', genre='Sci-Fi', duration=169, rating=4.6}

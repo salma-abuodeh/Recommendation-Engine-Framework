@@ -23,7 +23,8 @@ class FileWriterTest {
     @Test
     void testWriteReport_Books() throws Exception {
 
-        Path temp = Path.of("test_report_books.txt");
+        Path temp = Path.of("target/test-output/filewriter/test_report_books.txt");
+        Files.createDirectories(temp.getParent());
 
         List<Book> books = List.of(
                 new Book("B001", "Clean Code", 4.7, "Robert C. Martin", "Programming"),
@@ -44,7 +45,8 @@ class FileWriterTest {
     @Test
     void testWriteReport_Movies() throws Exception {
 
-        Path temp = Path.of("test_report_movies.txt");
+        Path temp = Path.of("target/test-output/filewriter/test_report_movies.txt");
+        Files.createDirectories(temp.getParent());
 
         List<Movie> movies = List.of(
                 new Movie("M001", "Inception", "Nolan", "Sci-Fi", 148, 4.8),
@@ -65,7 +67,8 @@ class FileWriterTest {
     @Test
     void testWriteReport_Courses() throws Exception {
 
-        Path temp = Path.of("test_report_courses.txt");
+        Path temp = Path.of("target/test-output/filewriter/test_report_courses.txt");
+        Files.createDirectories(temp.getParent());
 
         List<Course> courses = List.of(
                 new Course("C001", "Machine Learning", 4.8, "Andrew Ng", "Intermediate", "AI"),
@@ -86,7 +89,8 @@ class FileWriterTest {
     @Test
     void testWriteReport_Users() throws Exception {
 
-        Path temp = Path.of("test_report_users.txt");
+        Path temp = Path.of("target/test-output/filewriter/test_report_users.txt");
+        Files.createDirectories(temp.getParent());
 
         List<User> users = List.of(
                 new User("U001", "Mohammad", List.of("Programming", "AI"), 4.0),
@@ -109,7 +113,8 @@ class FileWriterTest {
     @Test
     void testWriteReport_EmptyItems() throws Exception {
 
-        Path temp = Path.of("test_report_empty.txt");
+        Path temp = Path.of("target/test-output/filewriter/test_report_empty.txt");
+        Files.createDirectories(temp.getParent());
 
         FileWriter.writeReport(temp, "empty-user", List.of());
 

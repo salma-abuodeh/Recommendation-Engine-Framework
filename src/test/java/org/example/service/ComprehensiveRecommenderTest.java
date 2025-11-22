@@ -23,7 +23,7 @@ class ComprehensiveRecommenderTest {
         courses = FileLoader.loadCourses(Path.of("src/main/resources/courses.csv"));
         users = FileLoader.loadUsers(Path.of("src/main/resources/users.csv"));
 
-        Files.createDirectories(Path.of("src/test/output"));
+        Files.createDirectories(Path.of("target/test-output/comprehensive"));
     }
 
     // ============================================================
@@ -72,7 +72,7 @@ class ComprehensiveRecommenderTest {
         }
 
         Files.writeString(
-                Path.of("src/test/output/01_BOOKS_all_strategies_all_users.txt"),
+                Path.of("target/test-output/comprehensive/01_BOOKS_all_strategies_all_users.txt"),
                 report.toString()
         );
     }
@@ -119,7 +119,7 @@ class ComprehensiveRecommenderTest {
         }
 
         Files.writeString(
-                Path.of("src/test/output/02_MOVIES_all_strategies_all_users.txt"),
+                Path.of("target/test-output/comprehensive/02_MOVIES_all_strategies_all_users.txt"),
                 report.toString()
         );
     }
@@ -166,7 +166,7 @@ class ComprehensiveRecommenderTest {
         }
 
         Files.writeString(
-                Path.of("src/test/output/03_COURSES_all_strategies_all_users.txt"),
+                Path.of("target/test-output/comprehensive/03_COURSES_all_strategies_all_users.txt"),
                 report.toString()
         );
     }
@@ -236,7 +236,7 @@ class ComprehensiveRecommenderTest {
         }
 
         Files.writeString(
-                Path.of("src/test/output/04_BOOKS_detailed_comparison.txt"),
+                Path.of("target/test-output/comprehensive/04_BOOKS_detailed_comparison.txt"),
                 report.toString()
         );
     }
@@ -307,7 +307,7 @@ class ComprehensiveRecommenderTest {
         }
 
         Files.writeString(
-                Path.of("src/test/output/05_MOVIES_detailed_comparison.txt"),
+                Path.of("target/test-output/comprehensive/05_MOVIES_detailed_comparison.txt"),
                 report.toString()
         );
     }
@@ -378,7 +378,7 @@ class ComprehensiveRecommenderTest {
         }
 
         Files.writeString(
-                Path.of("src/test/output/06_COURSES_detailed_comparison.txt"),
+                Path.of("target/test-output/comprehensive/06_COURSES_detailed_comparison.txt"),
                 report.toString()
         );
     }
@@ -431,7 +431,7 @@ class ComprehensiveRecommenderTest {
         }
 
         Files.writeString(
-                Path.of("src/test/output/07_category_averages_all_types.txt"),
+                Path.of("target/test-output/comprehensive/07_category_averages_all_types.txt"),
                 report.toString()
         );
     }
@@ -475,7 +475,7 @@ class ComprehensiveRecommenderTest {
         }
 
         Files.writeString(
-                Path.of("src/test/output/08_statistics_all_types.txt"),
+                Path.of("target/test-output/comprehensive/08_statistics_all_types.txt"),
                 report.toString()
         );
     }
@@ -516,7 +516,7 @@ class ComprehensiveRecommenderTest {
         }
 
         Files.writeString(
-                Path.of("src/test/output/09_diversity_all_types.txt"),
+                Path.of("target/test-output/comprehensive/09_diversity_all_types.txt"),
                 report.toString()
         );
     }
@@ -571,7 +571,7 @@ class ComprehensiveRecommenderTest {
         report.append(String.format("  Courses: %.2f (avg: %.2f)\n", courseSum, courseSum / courses.size()));
 
         Files.writeString(
-                Path.of("src/test/output/10_other_methods.txt"),
+                Path.of("target/test-output/comprehensive/10_other_methods.txt"),
                 report.toString()
         );
     }
@@ -621,7 +621,7 @@ class ComprehensiveRecommenderTest {
         report.append("9. distinctTopNByCategory():    ").append(distinct.size()).append(" books\n");
 
         Files.writeString(
-                Path.of("src/test/output/11_complete_demo.txt"),
+                Path.of("target/test-output/comprehensive/11_complete_demo.txt"),
                 report.toString()
         );
     }
@@ -659,7 +659,7 @@ class ComprehensiveRecommenderTest {
         summary.append("  12 - This summary\n");
 
         Files.writeString(
-                Path.of("src/test/output/12_MASTER_SUMMARY.txt"),
+                Path.of("target/test-output/comprehensive/12_MASTER_SUMMARY.txt"),
                 summary.toString()
         );
     }
