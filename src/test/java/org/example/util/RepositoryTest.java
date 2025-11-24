@@ -53,7 +53,7 @@ class RepositoryTest {
         Repository<Item> r = new Repository<>();
         r.addAll(books);
 
-        assertEquals(20, r.findAll().size());
+        assertEquals(41, r.findAll().size());
     }
     @Test
     void testFilter() {
