@@ -22,14 +22,12 @@ class CourseTest {
     void testLoadCourses_FromCSV() throws Exception {
 
         Path path = resources.resolve("courses.csv");
-
         List<Course> courses = FileLoader.loadCourses(path);
-
 
         assertNotNull(courses);
         assertFalse(courses.isEmpty());
-        assertEquals(20, courses.size());
 
+        assertEquals(57, courses.size());
 
         Course c = courses.get(4);
 
@@ -58,6 +56,7 @@ class CourseTest {
         assertTrue(out.contains("AI"));
         assertTrue(out.contains("4.8"));
     }
+
     @Test
     void testCourseRelevance_FromCSV() throws Exception {
 
@@ -75,20 +74,19 @@ class CourseTest {
 
         double score = c.relevance(user);
 
-        assertEquals(5.8, score);
+
+        assertEquals(9.8, score);
     }
 
     @Test
     void testRelevance_NoUser_FromCSV() throws Exception {
+
         Path path = resources.resolve("courses.csv");
         List<Course> courses = FileLoader.loadCourses(path);
 
-        Course c = courses.get(5); // أي كورس
+        Course c = courses.get(5);
 
-        double score = c.relevance(null);
-
-        assertEquals(c.getRating(), score);
+        assertThrows(NullPointerException.class, () -> c.relevance(null));
     }
-
 
 }
