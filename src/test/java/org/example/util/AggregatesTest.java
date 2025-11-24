@@ -33,6 +33,21 @@ class AggregatesTest {
 
         assertEquals(0.0, avg);
     }
+    // ---------------------------------------------------------
+    @Test
+    void testMaxRating() {
+        double max = Aggregates.maxRating(items);
+
+        assertEquals(5.0, max);
+    }
+
+    @Test
+    void testMaxRating_EmptyList() {
+        double max = Aggregates.maxRating(List.of());
+
+        assertEquals(0.0, max);
+    }
+
 
 
 }
