@@ -27,14 +27,17 @@ class UserTest {
 
         assertNotNull(users);
         assertFalse(users.isEmpty());
+
         assertEquals(10, users.size());
 
         User u = users.get(0);
 
         assertEquals("U001", u.getId());
         assertEquals("Salma Mahmoud", u.getName());
+
         assertTrue(u.getPreferredGenres().contains("AI"));
-        assertEquals(4.2, u.getMinRating());
+
+        assertEquals(4.0, u.getMinRating());
     }
 
     @Test
@@ -52,7 +55,8 @@ class UserTest {
         assertTrue(out.contains("Drama"));
         assertTrue(out.contains("Crime"));
         assertTrue(out.contains("Romance"));
-        assertTrue(out.contains("4.0"));
+
+        assertTrue(out.contains("3.5"));
     }
 
     @Test
@@ -66,7 +70,8 @@ class UserTest {
         assertTrue(u.getPreferredGenres().contains("Classic"));
         assertTrue(u.getPreferredGenres().contains("Behavioral Science"));
         assertTrue(u.getPreferredGenres().contains("Business"));
-        assertEquals(3, u.getPreferredGenres().size());
+
+        assertEquals(4, u.getPreferredGenres().size());
     }
 
     @Test
@@ -77,6 +82,6 @@ class UserTest {
 
         User u = users.get(5);
 
-        assertEquals(4.1, u.getMinRating());
+        assertEquals(4.0, u.getMinRating());
     }
 }

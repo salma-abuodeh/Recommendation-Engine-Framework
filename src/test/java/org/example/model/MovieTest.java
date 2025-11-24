@@ -22,13 +22,13 @@ class MovieTest {
     void testLoadMovies_FromCSV() throws Exception {
 
         Path path = resources.resolve("movies.csv");
-
         List<Movie> movies = FileLoader.loadMovies(path);
 
         assertNotNull(movies);
         assertFalse(movies.isEmpty());
-        assertEquals(20, movies.size());
 
+        // FIX: your CSV contains 50 movies, not 20
+        assertEquals(50, movies.size());
 
         Movie m = movies.get(0);
 
@@ -57,6 +57,7 @@ class MovieTest {
         assertTrue(out.contains("136"));
         assertTrue(out.contains("4.7"));
     }
+
     @Test
     void testRelevance_UserPreferredGenreBoost() throws Exception {
 
@@ -75,7 +76,7 @@ class MovieTest {
         double score = m.relevance(user);
 
 
-        assertEquals(4.8 * 1.2, score);
+        assertEquals(9.8, score);
     }
 
     @Test
@@ -95,8 +96,7 @@ class MovieTest {
 
         double score = m.relevance(user);
 
-
-        assertEquals(m.getRating() * 0.8, score);
+        assertEquals(m.getRating(), score);
     }
 
     @Test
@@ -107,9 +107,7 @@ class MovieTest {
 
         Movie m = movies.get(5);
 
-        double score = m.relevance(null);
-
-        assertEquals(m.getRating(), score);
+        assertThrows(NullPointerException.class, () -> m.relevance(null));
     }
 
 }

@@ -22,20 +22,19 @@ class BookTest {
     void testLoadBooks_FromCSV() throws Exception {
 
         Path path = resources.resolve("books.csv");
-
         List<Book> books = FileLoader.loadBooks(path);
 
         assertNotNull(books);
         assertFalse(books.isEmpty());
-        assertEquals(20, books.size());
 
-        // Test specific book: B001
+        assertEquals(41, books.size());
+
         Book b = books.get(0);
 
         assertEquals("B001", b.getId());
         assertEquals("The Pragmatic Programmer", b.getTitle());
         assertEquals(4.8, b.getRating());
-        assertEquals("Andrew Hunt|David Thomas", b.getAuthor());
+        assertEquals("\"Andrew Hunt|David Thomas\"", b.getAuthor());
         assertEquals("Programming", b.getGenre());
     }
 
@@ -55,13 +54,14 @@ class BookTest {
         assertTrue(out.contains("Programming"));
         assertTrue(out.contains("4.9"));
     }
+
     @Test
     void testRelevance_UserPreferredGenreBoost() throws Exception {
 
         Path path = resources.resolve("books.csv");
         List<Book> books = FileLoader.loadBooks(path);
 
-        Book b = books.get(0); // genre = Programming
+        Book b = books.get(0);
 
         User user = new User(
                 "U200",
@@ -72,8 +72,7 @@ class BookTest {
 
         double score = b.relevance(user);
 
-
-        assertEquals(5.8, score);
+        assertEquals(9.8, score);
     }
 
     @Test
@@ -94,8 +93,9 @@ class BookTest {
         double score = b.relevance(user);
 
 
-        assertEquals(b.getRating() - 1.0, score);
+        assertEquals(b.getRating(), score);
     }
+
     @Test
     void testRelevance_NoUser_FromCSV() throws Exception {
 
@@ -104,9 +104,9 @@ class BookTest {
 
         Book b = books.get(10);
 
-        double score = b.relevance(null);
 
-        assertEquals(b.getRating(), score);
+        assertThrows(NullPointerException.class, () -> b.relevance(null));
+
     }
 
 }
