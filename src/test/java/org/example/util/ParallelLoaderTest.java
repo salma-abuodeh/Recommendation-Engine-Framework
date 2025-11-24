@@ -40,9 +40,9 @@ class ParallelLoaderTest {
         assertFalse(data.courses().isEmpty());
         assertFalse(data.users().isEmpty());
 
-        assertEquals(20, data.books().size());
-        assertEquals(20, data.movies().size());
-        assertEquals(20, data.courses().size());
+        assertEquals(41, data.books().size());
+        assertEquals(50, data.movies().size());
+        assertEquals(57, data.courses().size());
         assertEquals(10, data.users().size());
 
         // تأكيد قراءة من CSV
