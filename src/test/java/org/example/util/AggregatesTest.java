@@ -47,6 +47,20 @@ class AggregatesTest {
 
         assertEquals(0.0, max);
     }
+    // ---------------------------------------------------------
+    @Test
+    void testMinRating() {
+        double min = Aggregates.minRating(items);
+
+        assertEquals(3.0, min);
+    }
+
+    @Test
+    void testMinRating_EmptyList() {
+        double min = Aggregates.minRating(List.of());
+
+        assertEquals(0.0, min);
+    }
 
 
 
